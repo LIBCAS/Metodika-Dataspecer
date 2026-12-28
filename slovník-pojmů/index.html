@@ -11,12 +11,18 @@
         <link rel="canonical" href="https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/">
       
       
+      
         <link rel="prev" href="../aplika%C4%8Dn%C3%AD-profily-datov%C3%BDch-struktur/">
       
       
       
+        
+        
+        
+      
+      
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.19">
+      <meta name="generator" content="zensical-0.0.74">
     
     
       
@@ -24,10 +30,15 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.4ab2de0c.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
       
       
 
@@ -41,16 +52,15 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
-    
     
     
   </head>
@@ -68,14 +78,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#slovnik-pojmu" class="md-skip">
-          Přeskočit obsah
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Přeskočit obsah
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -88,15 +95,16 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Záhlaví">
-    <a href=".." title="Metodika pro správu metadatových profilů" class="md-header__button md-logo" aria-label="Metodika pro správu metadatových profilů" data-md-component="logo">
+    <a href="./.." title="Metodika pro správu metadatových profilů" class="md-header__button md-logo" aria-label="Metodika pro správu metadatových profilů" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigace</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -155,34 +163,285 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
-      <div class="md-header__option">
-  <div class="md-select">
+      
+
+  
     
-    <button class="md-header__button md-icon" aria-label="Zvolte jazyk">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
-    </button>
-    <div class="md-select__inner">
-      <ul class="md-select__list">
-        
-          <li class="md-select__item">
-            <a href="./" hreflang="cs" class="md-select__link">
-              Čeština
-            </a>
-          </li>
-        
-          <li class="md-select__item">
-            <a href="../en/slovn%C3%ADk-pojm%C5%AF/" hreflang="en" class="md-select__link">
-              English
-            </a>
-          </li>
-        
-      </ul>
+    
+  
+  
+  
+  
+  <div class="md-header__option md-i18n" data-md-i18n data-md-i18n-base="../" data-md-i18n-manifest="../zensical-i18n.json">
+    <div class="md-select">
+      <button class="md-header__button md-i18n__button" aria-label="Zvolte jazyk (cs)">
+        <span class="md-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-languages" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
+        </span>
+        <span class="md-i18n__code" lang="cs">cs</span>
+        <span class="md-i18n__chevron md-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </span>
+      </button>
+      <div class="md-select__inner md-i18n__inner">
+        <ul class="md-select__list md-i18n__list">
+          
+            
+            
+              
+            
+            <li class="md-select__item">
+              
+                
+              
+              <a href=".&#x2f;.&#x2f;" hreflang="cs" lang="cs" class="md-select__link md-i18n__link" target="_self" data-md-i18n-locale="cs" data-md-i18n-root=".&#x2f;" aria-current="true">
+                <span class="md-i18n__name">Čeština</span>
+                <span class="md-i18n__locale">cs</span>
+                <span class="md-i18n__check md-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+              </a>
+            </li>
+          
+            
+            
+              
+            
+            <li class="md-select__item">
+              
+                
+              
+              <a href="..&#x2f;en&#x2f;slovn%C3%ADk-pojm%C5%AF&#x2f;" hreflang="en" lang="en" class="md-select__link md-i18n__link" target="_self" data-md-i18n-locale="en" data-md-i18n-root="en&#x2f;" >
+                <span class="md-i18n__name">English</span>
+                <span class="md-i18n__locale">en</span>
+                <span class="md-i18n__check md-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+              </a>
+            </li>
+          
+        </ul>
+      </div>
     </div>
+    <style>
+  .md-i18n .md-i18n__button:not([hidden]) {
+    display: inline-flex;
+    gap: .3rem;
+    align-items: center;
+    padding-inline: .5rem .4rem;
+    border-radius: 1rem;
+    transition: background-color .25s, opacity .25s;
+  }
+  .md-i18n__button:hover,
+  .md-i18n .md-select:focus-within .md-i18n__button {
+    background-color: color-mix(in srgb, currentcolor 8%, transparent);
+  }
+  .md-i18n__code {
+    font-size: .6rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+  .md-i18n .md-i18n__chevron svg {
+    width: .7rem;
+    height: .7rem;
+    opacity: .7;
+    transition: transform .25s cubic-bezier(.1, .7, .1, 1);
+  }
+  .md-i18n .md-select:hover .md-i18n__chevron svg,
+  .md-i18n .md-select:focus-within .md-i18n__chevron svg {
+    transform: rotate(180deg);
+  }
+  .md-i18n__inner {
+    min-width: 11rem;
+  }
+  .md-i18n__list {
+    padding: .3rem;
+  }
+  .md-i18n .md-i18n__link {
+    display: flex;
+    gap: .6rem;
+    align-items: center;
+    padding: .2rem .5rem;
+    border-radius: .3rem;
+    line-height: 1.6rem;
+  }
+  .md-i18n .md-i18n__link:is(:hover, :focus) {
+    background-color: var(--md-default-fg-color--lightest);
+  }
+  .md-i18n__name {
+    flex-grow: 1;
+    font-size: .7rem;
+    white-space: nowrap;
+  }
+  .md-i18n__locale {
+    font-size: .55rem;
+    font-weight: 700;
+    color: var(--md-default-fg-color--light);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+  .md-i18n .md-i18n__check svg {
+    width: .8rem;
+    height: .8rem;
+    color: var(--md-accent-fg-color);
+    visibility: hidden;
+  }
+  .md-i18n__link[aria-current] .md-i18n__name {
+    font-weight: 700;
+  }
+  .md-i18n__link[aria-current] .md-i18n__check svg {
+    visibility: visible;
+  }
+  .md-i18n__link[data-md-i18n-missing] .md-i18n__name {
+    color: var(--md-default-fg-color--light);
+  }
+  .md-typeset .md-i18n-notice {
+    display: flex;
+    gap: .6rem;
+    align-items: flex-start;
+    padding: .6rem .8rem;
+    margin: 0 0 1.5em;
+    font-size: .7rem;
+    color: var(--md-default-fg-color--light);
+    background-color: color-mix(in srgb, var(--md-accent-fg-color) 6%, transparent);
+    border: .05rem solid color-mix(in srgb, var(--md-accent-fg-color) 25%, transparent);
+    border-radius: .4rem;
+  }
+  .md-typeset .md-i18n-notice p {
+    margin: 0;
+  }
+  .md-i18n-notice .md-icon svg {
+    width: 1rem;
+    height: 1rem;
+    margin-top: .1rem;
+    color: var(--md-accent-fg-color);
+  }
+  @media screen and (max-width: 59.984375em) {
+    [dir=rtl] .md-i18n .md-select__inner {
+      left: 0;
+      transform: translate3d(0, .3rem, 0);
+    }
+    [dir=rtl] .md-i18n .md-select:is(:hover, :focus-within) .md-select__inner {
+      transform: translate3d(0, 0, 0);
+    }
+    [dir=rtl] .md-i18n .md-select__inner::after {
+      right: auto;
+      left: 1rem;
+    }
+  }
+  @media print {
+    .md-typeset .md-i18n-notice {
+      display: none;
+    }
+  }
+</style>
+    <script>
+  (function () {
+    var root = document.currentScript.parentElement
+    var base = new URL(root.dataset.mdI18nBase, location.href)
+    var links = root.querySelectorAll("[data-md-i18n-locale]")
+    var pages = null
+
+    /* Decode a path segment by segment, so encoded slashes and hashes are
+       compared correctly with the paths in the manifest */
+    function decode(path) {
+      return path.split("/").map(function (segment) {
+        try {
+          return decodeURIComponent(segment)
+        } catch (err) {
+          return segment
+        }
+      }).join("/")
+    }
+
+    /* Compute encoded path of current page, relative to the language root */
+    function current() {
+      var path = location.pathname
+      return path.startsWith(base.pathname)
+        ? path.slice(base.pathname.length)
+        : ""
+    }
+
+    /* Link languages to the current page, or their home pages */
+    function update() {
+      if (!pages) return
+      var path = current()
+      var page = decode(path)
+
+      /* Index pages are listed as folders or index.html, depending on the
+         use_directory_urls setting, while either form can be visited */
+      var alias = /(^|\/)$/.test(page)
+        ? page + "index.html"
+        : page.replace(/index\.html$/, "")
+      links.forEach(function (link) {
+        var locale = link.dataset.mdI18nLocale
+        var home = new URL(link.dataset.mdI18nRoot, base)
+
+        /* Leave links to other sites and other protocols untouched */
+        if (home.origin !== base.origin || !/^https?:$/.test(home.protocol))
+          return
+
+        /* Link to the current page, if the language has it */
+        var known = Object.hasOwn(pages, locale) ? pages[locale] : []
+        var exists = known.includes(page) || known.includes(alias)
+        link.href = exists
+          ? new URL(path, home).href + location.hash
+          : home.href
+        link.toggleAttribute("data-md-i18n-missing", !exists)
+      })
+    }
+
+    /* Load manifest, and update links on interaction */
+    fetch(root.dataset.mdI18nManifest)
+      .then(function (res) { return res.ok ? res.json() : {} })
+      .then(function (data) {
+        pages = data.pages && typeof data.pages === "object" ? data.pages : null
+        update()
+      })
+      .catch(function () {})
+    root.addEventListener("pointerenter", update)
+    root.addEventListener("focusin", update)
+
+    /* Update links on instant navigation, once the theme is loaded */
+    function observe() {
+      if (window.document$)
+        window.document$.subscribe(update)
+    }
+    if (document.readyState === "loading")
+      document.addEventListener("DOMContentLoaded", observe)
+    else
+      observe()
+
+    /* Close selector on escape */
+    root.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && root.contains(document.activeElement))
+        document.activeElement.blur()
+    })
+  })()
+</script>
   </div>
+
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Vyhledávání</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Vyhledávání">
+  <button type="button" class="md-search__button">
+    Vyhledávání
+  </button>
 </div>
+      
     
-    
-    
+    <div class="md-header__source">
+      
+    </div>
   </nav>
   
 </header>
@@ -208,10 +467,10 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigace" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="Metodika pro správu metadatových profilů" class="md-nav__button md-logo" aria-label="Metodika pro správu metadatových profilů" data-md-component="logo">
+    <a href="./.." title="Metodika pro správu metadatových profilů" class="md-nav__button md-logo" aria-label="Metodika pro správu metadatových profilů" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
     Metodika pro správu metadatových profilů
@@ -226,14 +485,18 @@
   
   
     <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+      <a href="./.." class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Úvod
+    
+  
+  Úvod
+
     
   </span>
+  
   
 
       </a>
@@ -253,9 +516,13 @@
   
   
   <span class="md-ellipsis">
-    Dataspecer
+    
+  
+  Dataspecer
+
     
   </span>
+  
   
 
       </a>
@@ -275,9 +542,13 @@
   
   
   <span class="md-ellipsis">
-    Editor modelu
+    
+  
+  Editor modelu
+
     
   </span>
+  
   
 
       </a>
@@ -297,9 +568,13 @@
   
   
   <span class="md-ellipsis">
-    Slovníky
+    
+  
+  Slovníky
+
     
   </span>
+  
   
 
       </a>
@@ -319,9 +594,13 @@
   
   
   <span class="md-ellipsis">
-    Aplikační profily
+    
+  
+  Aplikační profily
+
     
   </span>
+  
   
 
       </a>
@@ -341,9 +620,13 @@
   
   
   <span class="md-ellipsis">
-    Aplikační profily datových struktur
+    
+  
+  Aplikační profily datových struktur
+
     
   </span>
+  
   
 
       </a>
@@ -361,7 +644,7 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -372,27 +655,36 @@
   
   
   <span class="md-ellipsis">
-    Slovník pojmů
+    
+  
+  Slovník pojmů
+
     
   </span>
+  
   
 
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="./" class="md-nav__link md-nav__link--active">
+      <a href="././" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
-    Slovník pojmů
+    
+  
+  Slovník pojmů
+
     
   </span>
+  
   
 
       </a>
       
         
+
 
 <nav class="md-nav md-nav--secondary" aria-label="Obsah">
   
@@ -410,7 +702,9 @@
         <li class="md-nav__item">
   <a href="#aplikacni-profil" class="md-nav__link">
     <span class="md-ellipsis">
-      Aplikační profil
+      <span class="md-typeset">
+        Aplikační profil
+      </span>
     </span>
   </a>
   
@@ -419,7 +713,9 @@
         <li class="md-nav__item">
   <a href="#atribut-attribute" class="md-nav__link">
     <span class="md-ellipsis">
-      Atribut (attribute)
+      <span class="md-typeset">
+        Atribut (attribute)
+      </span>
     </span>
   </a>
   
@@ -428,7 +724,9 @@
         <li class="md-nav__item">
   <a href="#international-resource-identifier-iri" class="md-nav__link">
     <span class="md-ellipsis">
-      International Resource Identifier (IRI)
+      <span class="md-typeset">
+        International Resource Identifier (IRI)
+      </span>
     </span>
   </a>
   
@@ -437,7 +735,9 @@
         <li class="md-nav__item">
   <a href="#cross-origin-resource-sharing-cors" class="md-nav__link">
     <span class="md-ellipsis">
-      Cross-Origin Resource Sharing (CORS)
+      <span class="md-typeset">
+        Cross-Origin Resource Sharing (CORS)
+      </span>
     </span>
   </a>
   
@@ -446,7 +746,9 @@
         <li class="md-nav__item">
   <a href="#kardinalita" class="md-nav__link">
     <span class="md-ellipsis">
-      Kardinalita
+      <span class="md-typeset">
+        Kardinalita
+      </span>
     </span>
   </a>
   
@@ -455,7 +757,9 @@
         <li class="md-nav__item">
   <a href="#rdf" class="md-nav__link">
     <span class="md-ellipsis">
-      RDF
+      <span class="md-typeset">
+        RDF
+      </span>
     </span>
   </a>
   
@@ -464,7 +768,9 @@
         <li class="md-nav__item">
   <a href="#rizeny-slovnik" class="md-nav__link">
     <span class="md-ellipsis">
-      Řízený slovník
+      <span class="md-typeset">
+        Řízený slovník
+      </span>
     </span>
   </a>
   
@@ -473,7 +779,9 @@
         <li class="md-nav__item">
   <a href="#semanticke-datove-specifikace" class="md-nav__link">
     <span class="md-ellipsis">
-      Sémantické datové specifikace
+      <span class="md-typeset">
+        Sémantické datové specifikace
+      </span>
     </span>
   </a>
   
@@ -482,7 +790,9 @@
         <li class="md-nav__item">
   <a href="#slovnik" class="md-nav__link">
     <span class="md-ellipsis">
-      Slovník
+      <span class="md-typeset">
+        Slovník
+      </span>
     </span>
   </a>
   
@@ -491,7 +801,9 @@
         <li class="md-nav__item">
   <a href="#trida-class" class="md-nav__link">
     <span class="md-ellipsis">
-      Třída (class)
+      <span class="md-typeset">
+        Třída (class)
+      </span>
     </span>
   </a>
   
@@ -500,7 +812,9 @@
         <li class="md-nav__item">
   <a href="#vztah" class="md-nav__link">
     <span class="md-ellipsis">
-      Vztah
+      <span class="md-typeset">
+        Vztah
+      </span>
     </span>
   </a>
   
@@ -524,8 +838,22 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
                   <div class="md-sidebar__inner">
                     
+
 
 <nav class="md-nav md-nav--secondary" aria-label="Obsah">
   
@@ -543,7 +871,9 @@
         <li class="md-nav__item">
   <a href="#aplikacni-profil" class="md-nav__link">
     <span class="md-ellipsis">
-      Aplikační profil
+      <span class="md-typeset">
+        Aplikační profil
+      </span>
     </span>
   </a>
   
@@ -552,7 +882,9 @@
         <li class="md-nav__item">
   <a href="#atribut-attribute" class="md-nav__link">
     <span class="md-ellipsis">
-      Atribut (attribute)
+      <span class="md-typeset">
+        Atribut (attribute)
+      </span>
     </span>
   </a>
   
@@ -561,7 +893,9 @@
         <li class="md-nav__item">
   <a href="#international-resource-identifier-iri" class="md-nav__link">
     <span class="md-ellipsis">
-      International Resource Identifier (IRI)
+      <span class="md-typeset">
+        International Resource Identifier (IRI)
+      </span>
     </span>
   </a>
   
@@ -570,7 +904,9 @@
         <li class="md-nav__item">
   <a href="#cross-origin-resource-sharing-cors" class="md-nav__link">
     <span class="md-ellipsis">
-      Cross-Origin Resource Sharing (CORS)
+      <span class="md-typeset">
+        Cross-Origin Resource Sharing (CORS)
+      </span>
     </span>
   </a>
   
@@ -579,7 +915,9 @@
         <li class="md-nav__item">
   <a href="#kardinalita" class="md-nav__link">
     <span class="md-ellipsis">
-      Kardinalita
+      <span class="md-typeset">
+        Kardinalita
+      </span>
     </span>
   </a>
   
@@ -588,7 +926,9 @@
         <li class="md-nav__item">
   <a href="#rdf" class="md-nav__link">
     <span class="md-ellipsis">
-      RDF
+      <span class="md-typeset">
+        RDF
+      </span>
     </span>
   </a>
   
@@ -597,7 +937,9 @@
         <li class="md-nav__item">
   <a href="#rizeny-slovnik" class="md-nav__link">
     <span class="md-ellipsis">
-      Řízený slovník
+      <span class="md-typeset">
+        Řízený slovník
+      </span>
     </span>
   </a>
   
@@ -606,7 +948,9 @@
         <li class="md-nav__item">
   <a href="#semanticke-datove-specifikace" class="md-nav__link">
     <span class="md-ellipsis">
-      Sémantické datové specifikace
+      <span class="md-typeset">
+        Sémantické datové specifikace
+      </span>
     </span>
   </a>
   
@@ -615,7 +959,9 @@
         <li class="md-nav__item">
   <a href="#slovnik" class="md-nav__link">
     <span class="md-ellipsis">
-      Slovník
+      <span class="md-typeset">
+        Slovník
+      </span>
     </span>
   </a>
   
@@ -624,7 +970,9 @@
         <li class="md-nav__item">
   <a href="#trida-class" class="md-nav__link">
     <span class="md-ellipsis">
-      Třída (class)
+      <span class="md-typeset">
+        Třída (class)
+      </span>
     </span>
   </a>
   
@@ -633,7 +981,9 @@
         <li class="md-nav__item">
   <a href="#vztah" class="md-nav__link">
     <span class="md-ellipsis">
-      Vztah
+      <span class="md-typeset">
+        Vztah
+      </span>
     </span>
   </a>
   
@@ -649,52 +999,54 @@
           
           
             <div class="md-content" data-md-component="content">
+              
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
 
 
 
-<h1 id="slovnik-pojmu">Slovník pojmů</h1>
+<h1 id="slovnik-pojmu">Slovník pojmů<a class="headerlink" href="#slovnik-pojmu" title="Permanent link">&para;</a></h1>
 <p>Slovník pojmů obsahuje přehled základních pojmů používaných při datovém modelování v <a href="../dataspecer/">nástroji Dataspecer</a>.</p>
-<h2 id="aplikacni-profil">Aplikační profil</h2>
+<h2 id="aplikacni-profil">Aplikační profil<a class="headerlink" href="#aplikacni-profil" title="Permanent link">&para;</a></h2>
 <p>V metadatovém modelování je aplikační profil (application profile) specializovaný soubor pravidel a specifikací, který upravuje používání existujících metadatových schémat nebo standardů pro konkrétní účel, doménu nebo organizaci. Nejedná se tedy o nový metadatový standard, ale o kombinaci a úpravu již existujících prvků tak, aby vyhovovaly specifickým potřebám.</p>
-<h2 id="atribut-attribute">Atribut (attribute)</h2>
+<h2 id="atribut-attribute">Atribut (attribute)<a class="headerlink" href="#atribut-attribute" title="Permanent link">&para;</a></h2>
 <p>V datovém modelování představuje atribut konkrétní vlastnost třídy (entity), která popisuje určitý detail nebo aspekt její instance. Každý atribut má určený název, datový typ a může mít i další pravidla, jako je povinnost vyplnění nebo opakovatelnost. Například ve třídě <code>Address</code> (adresa) mohou být atributy jako <code>full address</code> (úplná adresa), <code>post code</code> (poštovní směrovací číslo), <code>post name</code> (název pošty), <code>locator designator</code> (číselné označení, např. číslo popisné), nebo <code>locator name</code> (název ulice). Atribut <code>latitude</code> (zeměpisná šířka) a <code>longitude</code> (zeměpisná délka) zase patří ke třídě <code>Geometry</code> a slouží k prostorovému určení adresy. Každý z těchto atributů zachycuje konkrétní informaci o adrese a společně tvoří strukturovaný popis dat, který lze jednoznačně interpretovat a strojově zpracovávat. Například konkrétní adresa může mít:</p>
-<pre><code class="language-text">post code = &quot;110 00&quot;
-locator name = &quot;Národní&quot;
-latitude = &quot;50.087&quot;
-</code></pre>
-<p>Každý z těchto údajů je hodnotou přiřazenou ke svému atributu.</p>
-<h2 id="international-resource-identifier-iri">International Resource Identifier (IRI)</h2>
+<p><div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>post code = "110 00"
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>locator name = "Národní"
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>latitude = "50.087"
+</span></code></pre></div>
+Každý z těchto údajů je hodnotou přiřazenou ke svému atributu.</p>
+<h2 id="international-resource-identifier-iri">International Resource Identifier (IRI)<a class="headerlink" href="#international-resource-identifier-iri" title="Permanent link">&para;</a></h2>
 <p>Jednoznačný identifikátor sloužící k označení zdrojů na webu, který na rozdíl od <code>URI</code> (Uniform Resource Identifier) umožňuje použití znaků z plné znakové sady Unicode – tedy i písmen s diakritikou, cyrilice, čínských znaků apod.
 IRI se používá zejména v prostředí sémantického webu, RDF, ontologií a metadatových modelů, kde zajišťuje globálně unikátní a čitelnou identifikaci pojmů, tříd nebo instancí.</p>
-<p>Příklad:</p>
-<pre><code class="language-text">https://data.město.cz/osoby/Jiří_Černý
-</code></pre>
-<h2 id="cross-origin-resource-sharing-cors">Cross-Origin Resource Sharing (CORS)</h2>
+<p>Příklad:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>https://data.město.cz/osoby/Jiří_Černý
+</span></code></pre></div></p>
+<h2 id="cross-origin-resource-sharing-cors">Cross-Origin Resource Sharing (CORS)<a class="headerlink" href="#cross-origin-resource-sharing-cors" title="Permanent link">&para;</a></h2>
 <p><strong>Cross-Origin Resource Sharing (CORS)</strong> je bezpečnostní mechanismus využívající HTTP hlavičky, který umožňuje webovým aplikacím přistupovat ke zdrojům (např. API nebo datovým sadám) na jiných doménách, než na kterých byly načteny. Standardně prohlížeče takové přeshraniční požadavky omezují kvůli ochraně uživatelských dat, ale pomocí CORS může server výslovně povolit přístup z jiných důvěryhodných domén. Tento mechanismus je důležitý zejména při zpřístupňování otevřených dat pro koncové uživatele nebo frontendové aplikace.</p>
 <p>Chování CORS je popsáno ve <a href="https://fetch.spec.whatwg.org/#http-cors-protocol">specifikaci Fetch Standard (WHATWG)</a> a praktické vysvětlení i příklady najdete na <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS">Mozilla Developer Network (MDN)</a>.</p>
-<h2 id="kardinalita">Kardinalita</h2>
+<h2 id="kardinalita">Kardinalita<a class="headerlink" href="#kardinalita" title="Permanent link">&para;</a></h2>
 <p>Kardinalita v datovém modelování určuje, kolikrát může nebo musí být určitý vztah nebo vlastnost mezi dvěma třídami použit. Jinak řečeno, popisuje počet výskytů, které jsou povolené nebo požadované mezi objekty.</p>
 <p>Například pokud má datová sada (<code>Dataset</code>) vlastnost <code>title</code>, kardinalita <code>1..1</code> znamená, že musí mít právě jeden název. Pokud by byla kardinalita <code>0..*</code>, může mít žádný, jeden nebo více názvů.</p>
 <p>Kardinalita se často zapisuje ve formátu:</p>
-<pre><code class="language-text">0..1 – nejvýše jeden výskyt (nepovinný)
-1..1 – právě jeden výskyt (povinný)
-0..* – libovolný počet výskytů (včetně nuly)
-1..* – alespoň jeden výskyt
-</code></pre>
-<h2 id="rdf">RDF</h2>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>0..1 – nejvýše jeden výskyt (nepovinný)
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>1..1 – právě jeden výskyt (povinný)
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>0..* – libovolný počet výskytů (včetně nuly)
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>1..* – alespoň jeden výskyt
+</span></code></pre></div>
+<h2 id="rdf">RDF<a class="headerlink" href="#rdf" title="Permanent link">&para;</a></h2>
 <p>(Resource Description Framework) je standard pro reprezentaci dat, který slouží k popisu informací pomocí trojic ve tvaru subjekt–predikát–objekt. Každá trojice vyjadřuje jedno tvrzení o nějakém zdroji, přičemž všechny prvky mohou být jednoznačně identifikovány pomocí URI. RDF se často používá k propojování dat z různých zdrojů a tvoří základ sémantického webu.</p>
-<p>Příklad trojice:</p>
-<pre><code class="language-text">&lt;http://example.org/JanNovak&gt; &lt;http://schema.org/jobTitle&gt; &quot;analytik&quot;
-</code></pre>
-<p>říká, že Jan Novák má pracovní pozici analytik.</p>
-<p>RDF se často zapisuje ve formátu TTL (Turtle). Například zápis:</p>
-<pre><code class="language-turtle">ex:JanNovak schema:jobTitle &quot;analytik&quot;
-</code></pre>
-<p>říká, že Jan Novák má pracovní pozici „analytik".</p>
-<h2 id="rizeny-slovnik">Řízený slovník</h2>
+<p>Příklad trojice:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>&lt;http://example.org/JanNovak&gt; &lt;http://schema.org/jobTitle&gt; "analytik"
+</span></code></pre></div>
+říká, že Jan Novák má pracovní pozici analytik.</p>
+<p>RDF se často zapisuje ve formátu TTL (Turtle). Například zápis:
+<div class="language-turtle highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nn">ex</span><span class="p">:</span><span class="nt">JanNovak</span> <span class="nn">schema</span><span class="p">:</span><span class="nt">jobTitle</span> <span class="s">"analytik"</span>
+</span></code></pre></div>
+říká, že Jan Novák má pracovní pozici „analytik".</p>
+<h2 id="rizeny-slovnik">Řízený slovník<a class="headerlink" href="#rizeny-slovnik" title="Permanent link">&para;</a></h2>
 <p>Řízené slovníky určují povolené hodnoty, které lze použít pro danou třídu či atribut (např. výběrem z hodnot ve vkládacím formuláři při vytváření záznamu). Systémy obvykle pracují s více řízenými slovníky, z nichž každý pokrývá jinou oblast popisu. Řízené slovníky se používají proto, aby byl popis dat jednotný, srozumitelný a strojově zpracovatelný.</p>
 <p>Příklady řízených slovníků:</p>
 <p>Typ zdroje </p>
@@ -703,18 +1055,20 @@ IRI se používá zejména v prostředí sémantického webu, RDF, ontologií a 
 <p>MIME typ – např. application/pdf, text/csv</p>
 <p>Přístupová práva – např. veřejný, omezený, neveřejný</p>
 <p>Některé řízené slovníky mohou být přebírány z externích autorit, jiné jsou spravovány lokálně a průběžně aktualizovány podle potřeb dané domény.</p>
-<h2 id="semanticke-datove-specifikace">Sémantické datové specifikace</h2>
+<h2 id="semanticke-datove-specifikace">Sémantické datové specifikace<a class="headerlink" href="#semanticke-datove-specifikace" title="Permanent link">&para;</a></h2>
 <p>Sémantická datová specifikace je formální popis datové struktury, který kromě technické definice dat (např. typy, atributy, vztahy) zahrnuje také význam těchto dat v konkrétním doménovém kontextu. Cílem je zajistit jednoznačnou interpretaci a správné porozumění datům napříč různými systémy, organizacemi i uživateli. Taková specifikace často využívá standardy jako ontologie, datové slovníky nebo modely typu <code>RDF</code>/<code>OWL</code>, které umožňují propojení dat s jejich sémantikou a tím podporují interoperabilitu, validaci a automatizované zpracování.</p>
-<h2 id="slovnik">Slovník</h2>
+<h2 id="slovnik">Slovník<a class="headerlink" href="#slovnik" title="Permanent link">&para;</a></h2>
 <p>Slovník je kolekce formálně definovaných pojmů (např. tříd, atributů a vztahů), které slouží pro popis datových struktur a metadat. Slovník obsahuje konkrétní sémantické prvky, které lze znovu používat napříč různými datovými modely. Ve slovníku jsou pojmy jednoznačně identifikovány (např. URI) a často vycházejí z existujících standardů (např. <code>DCAT</code>, <code>Dublin Core</code>, <code>DataCite</code>, <code>FOAF</code>).</p>
-<h2 id="trida-class">Třída (class)</h2>
+<h2 id="trida-class">Třída (class)<a class="headerlink" href="#trida-class" title="Permanent link">&para;</a></h2>
 <p>Třída v datovém modelování označuje typ objektů, které sdílejí stejné vlastnosti a význam. Používá se k popisu kategorií dat, jako jsou např. <code>osoby</code>, <code>adresy</code>, <code>dokumenty</code> nebo <code>distribuční soubory</code>. Každý konkrétní objekt v datech je instancí nějaké třídy. Třídy mohou být hierarchicky uspořádány (např. podtřídy) a mohou mít přiřazené atributy a vztahy.
 Jedna třída může být použita u více aplikačních profilů.</p>
-<h2 id="vztah">Vztah</h2>
+<h2 id="vztah">Vztah<a class="headerlink" href="#vztah" title="Permanent link">&para;</a></h2>
 <p>Popisuje vztahy mezi dvěma třídami aplikačního profilu.</p>
-<p>Příklad:</p>
-<pre><code class="language-text">Dataset has funding reference
-</code></pre>
+<p>Příklad:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Dataset has funding reference
+</span></code></pre></div></p>
+
+
 
 
 
@@ -761,6 +1115,13 @@ Jedna třída může být použita u více aplikačních profilů.</p>
 
 <!-- Footer -->
 <footer class="md-footer">
+  <div class="md-grid">
+    <div class="md-typeset" style="max-width: 60%; margin: 0 auto; padding: 1em 0;">
+      <a class="md-button md-button--primary" href="../metodika.pdf" download>
+        Stáhnout metodiku jako PDF
+      </a>
+    </div>
+  </div>
   
 
   <div class="md-grid">
@@ -801,7 +1162,7 @@ Jedna třída může být použita u více aplikačních profilů.</p>
       
     
     <a href="https://github.com/libcas/Metodika-Dataspecer" target="_blank" rel="noopener" title="github.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
     </a>
   
 </div>
@@ -811,17 +1172,22 @@ Jedna třída může být použita u více aplikačních profilů.</p>
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
     
     
       
-      <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Zkop\u00edrov\u00e1no do schr\u00e1nky", "clipboard.copy": "Kop\u00edrovat do schr\u00e1nky", "search.result.more.one": "1 dal\u0161\u00ed na t\u00e9to str\u00e1nce", "search.result.more.other": "# v\u00edce na t\u00e9to str\u00e1nce", "search.result.none": "Nenalezeny \u017e\u00e1dn\u00e9 dokumenty", "search.result.one": "Nalezen\u00fd dokument: 1", "search.result.other": "Nalezen\u00e9 dokumenty: #", "search.result.placeholder": "Pi\u0161te co se m\u00e1 vyhledat", "search.result.term.missing": "Chyb\u011bj\u00edc\u00ed", "select.version": "Vyberte verzi"}, "version": null}</script>
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":[],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Zkopírováno do schránky","clipboard.copy":"Kopírovat do schránky","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 další na této stránce","search.result.more.other":"# více na této stránce","search.result.none":"Nenalezeny žádné dokumenty","search.result.one":"Nalezený dokument: 1","search.result.other":"Nalezené dokumenty: #","search.result.placeholder":"Pište co se má vyhledat","search.result.term.missing":"Chybějící","select.version":"Vyberte verzi"},"version":null}</script>
     
     
-      <script src="../assets/javascripts/bundle.92b07e13.min.js"></script>
+      <script src="../assets/javascripts/bundle.d31f0ffa.min.js"></script>
       
     
   </body>
