@@ -1,0 +1,5 @@
+zensical==0.0.74
+zensical-i18n==0.3.0
+ghp-import==2.1.0
+beautifulsoup4==4.13.4
+weasyprint==66.0

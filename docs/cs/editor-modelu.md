@@ -1,12 +1,12 @@
 # Editor modelu
-![ Katalog](../assets/images/katalog.webp) 
+![ Katalog](assets/images/katalog.webp)
 
 V hlavním rozhraní vidíme po levé straně katalog. Ten obsahuje prvky které můžeme přidat do vlastního aplikačního profilu. 
 
 V horním rozhraní mám možnost práci uložit (tlačítko save). Práci je třeba pravidelně ukládat.
 V Dataspeceru není automatické ukládání.
 
-![ Ulozit](../assets/images/save.webp)
+![ Ulozit](assets/images/save.webp)
 
 **Classes (Třídy)**
  [Třída](slovník-pojmů.md#trida-class) označuje typ objektů, které sdílejí stejné vlastnosti a význam.

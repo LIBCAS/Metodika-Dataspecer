@@ -1,0 +1,99 @@
+@page {
+  size: A4;
+  margin: 25mm;
+  @bottom-right {
+    content: counter(page);
+    font: 9pt sans-serif;
+  }
+}
+
+@page :first {
+  margin-top: 30mm;
+  margin-bottom: 35mm;
+  @top-left {
+    content: element(first-header);
+  }
+  @bottom-center {
+    content: element(first-footer);
+  }
+  @bottom-right {
+    content: none;
+  }
+}
+
+.first-header {
+  position: running(first-header);
+}
+
+.first-header img {
+  width: 74mm;
+}
+
+.first-footer {
+  position: running(first-footer);
+  width: 160mm;
+  font: 6pt/1.2 sans-serif;
+}
+
+.first-footer img {
+  width: 95mm;
+  vertical-align: middle;
+}
+
+.first-footer div {
+  display: inline-block;
+  width: 63mm;
+  text-align: right;
+  vertical-align: middle;
+}
+
+body {
+  font: 10.5pt/1.4 sans-serif;
+  color: #222;
+}
+
+section + section {
+  break-before: page;
+}
+
+h1, h2, h3, h4 {
+  break-after: avoid;
+}
+
+h1 {
+  font-size: 19pt;
+}
+
+h2 {
+  font-size: 15pt;
+}
+
+h3 {
+  font-size: 12pt;
+}
+
+a {
+  color: #164b87;
+  overflow-wrap: anywhere;
+}
+
+img {
+  max-width: 100%;
+  max-height: 200mm;
+  object-fit: contain;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 0.5pt solid #999;
+  padding: 3pt;
+}

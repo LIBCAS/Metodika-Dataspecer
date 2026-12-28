@@ -1,3 +1,6 @@
 .venv/
-# MkDocs documentation
+.zensical-i18n/
+__pycache__/
+/docs/cs/metodika.pdf
+/docs/en/metodika.pdf
 site*/

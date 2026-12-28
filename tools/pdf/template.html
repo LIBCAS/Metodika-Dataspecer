@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ locale }}">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title }}</title>
+</head>
+<body>
+  <div class="first-header">
+    <img src="{{ header_image }}" alt="National Czech Programme EOSC">
+  </div>
+  <div class="first-footer">
+    <img src="{{ footer_image }}" alt="Evropská unie a Ministerstvo školství, mládeže a tělovýchovy">
+    <div>
+      <strong>Národní repozitářová platforma<br>pro výzkumná data (NRP)</strong><br>
+      CESNET, zájmové sdružení právnických osob<br>
+      Korespondenční adresa: Gen. Píky 430/26, 160 00 Praha<br>
+      info@eosc.cz; www.eosc.cz
+    </div>
+  </div>
+  {% for id, article in sections %}
+  <section id="{{ id }}">{{ article }}</section>
+  {% endfor %}
+</body>
+</html>

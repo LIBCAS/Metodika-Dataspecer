@@ -1,22 +1,22 @@
 If we created a CCMM profile with the "Autoprofile" option, data structure profiles were created as well.
 
-![Data structure overview](../assets/images/ds_ap_overview_en.webp)
+![Data structure overview](assets/images/ds_ap_overview_en.webp)
 
 We use these so that the resulting XML schemas are also structurally compatible with those in CCMM.
 When viewing a specific structure, we can see the `[Structure profile]` tag, which indicates that this data structure is a profile of an existing data structure (from CCMM).
 Specifically, XML instances of these extended data structures should be valid against the original CCMM XSD, which, however, will not validate any extension.
 XSDs generated from the data structure profile then validate CCMM including extensions.
 
-![Data structure profile](../assets/images/ds_ap_structure_en.webp)
+![Data structure profile](assets/images/ds_ap_structure_en.webp)
 
 In a data structure profile, we can add new items from the current application profile, extending the CCMM data structure at that point. Optional items can also be removed.
 New items are marked with `[New in profile]`.
 
-![New item in a data structure profile](../assets/images/ds_ap_new_value_en.webp)
+![New item in a data structure profile](assets/images/ds_ap_new_value_en.webp)
 
 For the extended data structure, we also set a custom prefix and XML namespace.
 
-![Data structure profile namespace](../assets/images/ds_ap_namespace_en.webp)
+![Data structure profile namespace](assets/images/ds_ap_namespace_en.webp)
 
 When generating the resulting documentation, we get 2 XML schemas for each data structure profile:
 
@@ -40,6 +40,6 @@ targetNamespace="https://schema.ccmm.cz/research-data/1.1">
 
 An extension XML schema with the extension namespace, referenced from the previous XSD.
 
-![XSD extension of a data structure profile](../assets/images/ds_ap_xsd_extension_cs.webp)
+![XSD extension of a data structure profile](assets/images/ds_ap_xsd_extension_cs.webp)
 
 

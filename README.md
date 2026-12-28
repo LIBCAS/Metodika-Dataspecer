@@ -1,19 +1,36 @@
 # Metodika pro správu metadatových profilů
 Metodika pro správu metadatových profilů.
 
-Tvořena je v nástroji [MkDocs](https://www.mkdocs.org/) s pluginy [`mkdocs-material`](https://squidfunk.github.io/mkdocs-material/) a [`mkdocs-static-i18n`](https://github.com/ultrabug/mkdocs-static-i18n).
+Tvořena je v nástroji [Zensical](https://zensical.org/) s nástrojem
+[`zensical-i18n`](https://github.com/hsandmann/zensical-i18n), který zajišťuje
+českou a anglickou verzi. Konfigurace je v `zensical.toml`.
 
-Pro lokální vvývoj je tedy třeba:
+Pro lokální vývoj je třeba:
 1. Mít nainstalovaný Python alespoň 3.11, `pip` a `venv`.
 2. Naklonovat repozitář `git clone git@github.com:LIBCAS/Metodika-Dataspecer.git`
 3. `cd Metodika-Dataspecer`
 4. Vytvořit virtuální prostředí `python3 -m venv .venv`
 5. Aktivovat virtuální prostředí `source .venv/bin/activate`
-6. Nainstalovat MkDocs: `pip install mkdocs`
-7. Nainstalovat `mkdocs-material`: `pip install mkdocs-material`
-8. Nainstalovat `mkdocs-static-i18n`: `pip install mkdocs-static-i18n`
-9. Spustit `mkdocs serve` pro vvojové prostředí
-10. Spustit `mkdocs gh-deploy` pro publikaci do branche `gh-pages` a tedy na web
+6. Nainstalovat závislosti: `pip install -r requirements.txt`
+7. Spustit `python tools/pdf/preview.py --lang cs` nebo `python tools/pdf/preview.py --lang en` pro náhled zvoleného jazyka včetně PDF.
+8. Vytvořit obě jazykové verze: `zensical-i18n build --clean`
+9. Vytvořit PDF obou jazykových verzí: `python tools/pdf/build.py`
+10. Publikovat vytvořený adresář `site` do větve `gh-pages`: `ghp-import -n -p site`
+
+Použijte `zensical-i18n`, nikoli samotný příkaz `zensical`: ten zatím
+vícejazyčnou konfiguraci ignoruje. Náhled zobrazuje jeden jazyk a vyhledávání
+je omezeno na aktuální jazyk. Publikace předpokládá, že GitHub Pages používá
+větev `gh-pages`. Rozhraní vyhledávání je zatím pouze v angličtině.
+
+Generování PDF vyžaduje také systémové knihovny WeasyPrintu, viz
+[návod k instalaci](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation).
+PDF se vytvářejí z hotového webu v pořadí položek navigace. Vzhled záhlaví
+a zápatí lze upravit v `tools/pdf/template.html` a `tools/pdf/style.css`.
+Náhled PDF vytvoří při spuštění; po změnách obsahu je nutné náhled znovu
+spustit nebo znovu vytvořit PDF příkazem `python tools/pdf/build.py` po
+sestavení webu. Před spuštěním dalšího náhledu nejprve ukončete ten stávající.
+Při dalším sestavení webu je nutné PDF vytvořit znovu
+před publikací.
 
 # Acknowledgments
 

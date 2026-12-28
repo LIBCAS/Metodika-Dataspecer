@@ -6,8 +6,8 @@ V takovém případe je nadefinujeme ve svém novém slovníku, který pak použ
 
 Slovník vytvoříme jako nový projekt typu Slovník, čímž se dostaneme do [editoru modelu](editor-modelu.md).
 
-![Nový projekt](../assets/images/nový_projekt.webp)
-![Slovník](../assets/images/průvodce_projektem.webp)
+![Nový projekt](assets/images/nový_projekt.webp)
+![Slovník](assets/images/průvodce_projektem.webp)
 
 ## Tvorba slovníku
 
@@ -32,19 +32,19 @@ Vlastnost nebo generalizaci/specializaci lze přidat buď v katalogu, nebo pota�
 ## Přidání existujících slovníků do projektu
 
 Pro využití pojmů z existujících slovníků, například pro definiční obor či obor hodnot nějaké vlastnosti, nebo pro specializaci třídy či vlastnosti, je třeba existující slovník přidat jako další model tlačítkem ➕ v sekci Vocabularies v katalogu.
-![Přidat slovník](../assets/images/add_vocabulary.webp)
+![Přidat slovník](assets/images/add_vocabulary.webp)
 
 Lze využít často používaných slovníků (well known vocabularies),
 
-![Přidat často používaný slovník](../assets/images/add_vocabulary_well_known.webp)
+![Přidat často používaný slovník](assets/images/add_vocabulary_well_known.webp)
 
 nebo importovat slovník prostřednictvím URL, přičemž je třeba, aby byl slovník dostupný v nějaké serializaci [RDF](slovník-pojmů.md#rdf), a webový server hostující slovník byl nakonfigurován pro podporu techniky [CORS](slovník-pojmů.md#cross-origin-resource-sharing-cors).
 
-![Přidat vlastní slovník](../assets/images/add_vocabulary_custom.webp)
+![Přidat vlastní slovník](assets/images/add_vocabulary_custom.webp)
 
 Následně budou třídy a vlastnosti ze slovníku přidány do katalogu, a je možné je přidávat na plátno a používat.
 
-![Přidaný slovník DCAT](../assets/images/dcat_added.webp)
+![Přidaný slovník DCAT](assets/images/dcat_added.webp)
 
 ## Co nakonec?
 Uložit pomocí tlačítka `💾👋 Save and leave` a [vygenerovat dokumentaci](dataspecer.md#moznosti-projektu).

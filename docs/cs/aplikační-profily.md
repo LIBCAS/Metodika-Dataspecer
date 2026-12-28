@@ -13,11 +13,11 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 ## Vytvoření nového aplikačního profilu
 V hlavním menu zvolte možnost „Průvodce projektem“ – Vytvořit aplikační profil.
 
-![Nový projekt](../assets/images/nový_projekt.webp)
+![Nový projekt](assets/images/nový_projekt.webp)
 
 Vyberte "Aplikační profil"
 
-![Průvodce projektem](../assets/images/nový_ap.webp)
+![Průvodce projektem](assets/images/nový_ap.webp)
 
 1. Do **URL** vložte URL specifikace, ze které chcete aplikační profil vytvořit. 
    Pokud vytváříte aplikační profil pro CCMM, vložte link na něj:
@@ -35,7 +35,7 @@ Vyberte "Aplikační profil"
 Záložka *profile* obsahuje všechny slovniky použité ve výchozím metadatovém modelu.
 Mohu si zobrazit co obsahuje zvolený slovník.
 
-![Informace o novém aplikačním profilu](../assets/images/nový_ap_info.webp)
+![Informace o novém aplikačním profilu](assets/images/nový_ap_info.webp)
 
 Po vytvoření nového aplikačního profilu se otevře editor modelu.
 
@@ -70,7 +70,7 @@ Rozhodneme se, zda chceme třídu převzít tak, jak je definována ve výchozí
 
 ## Přidání profilů atributů
 
-![Profil atributu](../assets/images/add_attribute.webp)
+![Profil atributu](assets/images/add_attribute.webp)
 
 U profilů tříd je možné přidat profily atributů.
 To uděláme nejlépe nalezením atributu či profilu atributu v katalogu a kliknutím na 🧲.

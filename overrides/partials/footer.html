@@ -22,7 +22,14 @@
 
 <!-- Footer -->
 <footer class="md-footer">
-  {% if i18n_page_locale == "cs" %}
+  <div class="md-grid">
+    <div class="md-typeset" style="max-width: 60%; margin: 0 auto; padding: 1em 0;">
+      <a class="md-button md-button--primary" href="{{ base_url }}/metodika.pdf" download>
+        {% if config.theme.language == "cs" %}Stáhnout metodiku jako PDF{% else %}Download the methodology as PDF{% endif %}
+      </a>
+    </div>
+  </div>
+  {% if config.theme.language == "cs" %}
 
   <div class="md-grid">
     <div class="custom-footer md-typeset" style="max-width: 60%; margin: 0 auto; padding: 1em 0;">
@@ -36,7 +43,7 @@
     </div>
   </div>
 
-  {% elif i18n_page_locale == "en" %}
+  {% elif config.theme.language == "en" %}
   <div class="md-grid">
     <div class="custom-footer md-typeset" style="max-width: 60%; margin: 0 auto; padding: 1em 0;">
       <div class="footer-logos">

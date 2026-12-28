@@ -16,8 +16,8 @@ If they are hosted on a server that does not support CORS technique, and it is n
 ## Creating a new application profile
 In the main menu, choose "Project Guide" – Create application profile.
 
-![New Project](../assets/images/nový_projekt_eng.webp)
-![Project Guide](../assets/images/nový_ap_eng.webp)
+![New Project](assets/images/nový_projekt_eng.webp)
+![Project Guide](assets/images/nový_ap_eng.webp)
 
 1. Enter **project name** (e.g., "CCMM AP for domain XY").
 
@@ -32,8 +32,8 @@ In the main menu, choose "Project Guide" – Create application profile.
 The *profile* tab contains all vocabularies used in the default metadata model.
 I can display what the selected vocabulary contains.
 
-![Display](../assets/images/zobrazenimodel.webp)
-![Visual Model](../assets/images/vizualni_model.webp)
+![Display](assets/images/zobrazenimodel.webp)
+![Visual Model](assets/images/vizualni_model.webp)
 
 ## ▶️ Selection of classes included in the application profile
 
@@ -62,7 +62,7 @@ We decide whether we want to adopt the class as it is defined in the default met
 **Role:** I determine whether the role will be main or supportive. Main roles are important elements of the metadata profile, e.g., dataset, catalog. Supportive includes less important ones, e.g., theme. Roles are not inherited between profiles.
 
 On the left I see the catalog - classes in the application profile. Added ones are colored green. On the right is the visual model where I see
-![Class Display](../assets/images/katalog_vizualni.webp)
+![Class Display](assets/images/katalog_vizualni.webp)
 
 ## ▶️ Adding attributes
 For classes, it is then necessary to add attributes.
@@ -70,12 +70,12 @@ For classes, it is then necessary to add attributes.
 
 2. Define what you are based on **Profile of** and for which class you define the attribute **Domain**.
 
-![Attribute](../assets/images/add_attribute.webp)
+![Attribute](assets/images/add_attribute.webp)
 
 ## ▶️ Adding relationships between classes
 Now we add another class to our profile (funding reference).
 In the relationship section, I add a relationship between these classes (has funding reference).
-![Relationship](../assets/images/relationship_profile.webp)
+![Relationship](assets/images/relationship_profile.webp)
 1. I add an attribute with the plus symbol.
 
 2. Define what you are based on **Profile of** and for which class you define the attribute **Domain**
