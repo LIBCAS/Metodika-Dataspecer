@@ -21,7 +21,7 @@ The catalog shows loaded vocabularies and application profiles, lists of classes
 **Profiles** Here we see all elements added to the created [Application Profile](slovník-pojmů.md#application-profile).
 
 **Generalizations**
-Contains a list of specialization relationships.
+Contains a list of specialization relationships in vocabularies.
 
 ## Control Panel
 In the control panel, the most important element is the option to save work (💾 Save button), or save and leave the editor (💾👋 Save and leave button).

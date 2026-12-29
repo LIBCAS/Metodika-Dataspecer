@@ -14,23 +14,31 @@ Vocabularies or application profiles that we want to use in Dataspecer must be h
 If they are hosted on a server that does not support CORS technique, and it is not in our power to ensure support, we can copy the file to a web that supports CORS technique, e.g., [GitHub Pages](https://pages.github.com).
 
 ## Creating a new application profile
-In the main menu, choose "Project Guide" – Create application profile.
+In the main menu, choose "New dataspec", then select "Application Profile".
 
-![New Project](assets/images/nový_projekt_eng.webp)
-![Project Guide](assets/images/nový_ap_eng.webp)
+![New Project](assets/images/nový-projekt-en.webp)
+![Project Guide](assets/images/nový-ap-en.webp)
 
-1. Enter **project name** (e.g., "CCMM AP for domain XY").
+1. Enter the **URL** of the specification from which you want to create the application profile.
+    For CCMM, use [https://model.ccmm.cz/research-data/en/](https://model.ccmm.cz/research-data/en/).
+    If you already know you want to profile other specifications, enter their URLs on additional lines.
+    We will not use the **Choose OFN vocabularies** option.
 
-2. Insert **specification URL** of the model from which you want to create the application profile.  
-   If you are creating an application profile for CCMM, insert a link to it:  
-   [https://techlib.github.io/CCMM/en/](https://techlib.github.io/CCMM/en/)
+2. Leave **Autoprofile** selected to create a profile of the entire CCMM, or any other profiled specification, including their data structures. Class and property profiles will not be added to the canvas automatically, but they will be present in the profile and can be added manually.
 
-3. Fill in **Base IRI** – basic IRI (Internationalized Resource Identifier),  
-   under which elements of your profile will be identified: `https://example.com/profile/myprofile/`
+3. Enter a **Name** (e.g., "CCMM AP for domain XY") and, optionally, a **Description**.
 
-   **Note:** We recommend thinking ahead; however, it can be modified later.
-The *profile* tab contains all vocabularies used in the default metadata model.
-I can display what the selected vocabulary contains.
+4. Fill in **Base IRI** – the base IRI (Internationalized Resource Identifier) for the elements of your profile: `https://example.com/profile/myprofile#`
+
+    **Note:** We recommend thinking ahead; however, it can be modified later.
+    The *profile* tab contains all vocabularies used in the default metadata model.
+    You can display the contents of a selected vocabulary.
+
+5. Optionally, label the project using the **Tags** field.
+
+6. Click **Create** to create the application profile. The specifications being profiled must be available, and this step may take some time.
+
+![New application profile details](assets/images/nový-ap-info-en.webp)
 
 ![Display](assets/images/zobrazenimodel.webp)
 ![Visual Model](assets/images/vizualni_model.webp)
@@ -60,6 +68,10 @@ We decide whether we want to adopt the class as it is defined in the default met
 **External documentation:** Link to external documentation describing the given class.
 
 **Role:** I determine whether the role will be main or supportive. Main roles are important elements of the metadata profile, e.g., dataset, catalog. Supportive includes less important ones, e.g., theme. Roles are not inherited between profiles.
+
+![Assigning a controlled vocabulary](assets/images/cv-assignment-en.webp)
+
+**Controlled vocabularies:** Here you can assign controlled vocabularies to the class profile, specifying where instances of the class must come from. Multiple controlled vocabularies can be assigned. For each one, specify whether its entries must be used (**MUST**), at least one entry must be used (**AT LEAST ONE**), its use is recommended (**RECOMMENDED**), or it is merely mentioned as an option (**MAY**).
 
 On the left I see the catalog - classes in the application profile. Added ones are colored green. On the right is the visual model where I see
 ![Class Display](assets/images/katalog_vizualni.webp)

@@ -58,6 +58,15 @@ ex:JanNovak schema:jobTitle "analyst"
 ```
 says that Jan Novák has the job title "analyst".
 
+## Controlled Vocabularies
+Controlled vocabularies, also known as code lists, enumerate values for a property, such as continents, countries, or frequencies.
+They can be flat or hierarchical; hierarchical vocabularies are taxonomies.
+Their lifecycle differs from that of the specification in which they are used, and they are typically updated more frequently.
+They are often published as open data.
+
+Some controlled vocabularies are adopted from external authorities, while others are maintained locally and updated according to the needs of the domain.
+They are typically modeled using the [Simple Knowledge Organization System (SKOS)](https://www.w3.org/TR/skos-reference/).
+
 ## Semantic Data Specifications
 A semantic data specification is a formal description of a data structure that, in addition to the technical definition of data (e.g., types, attributes, relationships), also includes the meaning of this data in a specific domain context. The goal is to ensure unambiguous interpretation and correct understanding of data across different systems, organizations, and users. Such a specification often uses standards such as ontologies, data vocabularies, or models like `RDF`/`OWL`, which enable linking data with their semantics and thus support interoperability, validation, and automated processing.
 

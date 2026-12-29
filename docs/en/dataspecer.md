@@ -6,7 +6,7 @@ In the Dataspecer interface, a specification is called a project.
 
 ## Project Manager
 
-![Project Manager](assets/images/manager_eng.webp)
+![Project Manager](assets/images/manager-en.webp)
 
 The basic interface is the project manager.
 Each vocabulary and each application profile is a separate project.
@@ -14,24 +14,26 @@ You can click on a project to see its internal structure, but we won't need that
 
 ## Project Options
 
-![Project Options](assets/images/další_možnosti_eng.webp)
+![Project Options](assets/images/další-možnosti-en.webp)
 
 - **Export specification** downloads the specification of the created vocabulary/application profile as a zip archive for web publication, e.g., on [GitHub Pages](https://pages.github.com).
 - **Show documentation (cs/en)** displays a preview of the documentation for the created specification in English or Czech, see [generated documentation](#generated-documentation).
 - **Edit documentation template** Opens an HTML editor where you can edit the appearance of the template for creating documentation. It uses the [ReSpec](https://respec.org/docs/) system.
-- **Import from URL** allows adding an existing vocabulary or application profile created in Dataspecer to the current specification.
-- **Backup to file** downloads a backup of the project as a ZIP archive, which can be uploaded again to any Dataspecer instance using the Import button. However, you cannot upload a backup to an instance where the imported project already exists.
-- **Duplicate** Creates a copy of the project.
+- **Profile dataspec from URL** allows adding an existing vocabulary or application profile created in Dataspecer to the current specification for profiling.
+- **Controlled vocabularies** lets you identify controlled vocabularies for use in the specification.
+- **Backup to file** downloads a backup of the project as a ZIP archive, which can be uploaded again to any Dataspecer instance using the **Import** button. However, before restoring a backup in an instance where the project already exists, it needs to be deleted. We recommend archiving this backup in the specification's Git repository after every major change.
+- **Clone project** creates a copy of the project.
 - **Rename** renames the project.
+- **Edit tags** lets you edit the project's colored tags.
 - **Edit data model** is used for debugging, we won't need it.
 - **Delete** deletes the project.
 
 ## New Specification
-To create a new specification, click on the Project Guide button.
-![New Project](assets/images/nový_projekt_eng.webp)
+To create a new specification, click the New dataspec button.
+![New Project](assets/images/nový-projekt-en.webp)
 
 And choose one of the options:
-![Project Guide](assets/images/průvodce_projektem_eng.webp)
+![New Specification](assets/images/průvodce_projektem-en.webp)
 
 Both vocabulary and application profile are created in the [**model editor**](editor-modelu.md).
 

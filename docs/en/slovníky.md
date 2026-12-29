@@ -6,8 +6,8 @@ In such case, we define them in our new vocabulary, which we then use in the app
 
 We create a vocabulary as a new project of type Vocabulary, which takes us to the [model editor](editor-modelu.md).
 
-![New Project](assets/images/nový_projekt_eng.webp)
-![Vocabulary](assets/images/průvodce_projektem_eng.webp)
+![New Project](assets/images/nový-projekt-en.webp)
+![Vocabulary](assets/images/průvodce_projektem-en.webp)
 
 ## Creating a vocabulary
 
