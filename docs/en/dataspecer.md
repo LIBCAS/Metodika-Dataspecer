@@ -1,10 +1,20 @@
 # Tool for Metadata Profile Management: Dataspecer
 Dataspecer is a tool for creating, managing and visualizing semantic data specifications, i.e., vocabularies and application profiles.
 Based on these, it is also possible to derive other technical artifacts, especially data schemas (XML, JSON, CSV).
+
+## Running Dataspecer
+
 You can try the application on the [demo instance](https://demo.dataspecer.com/).
-In the Dataspecer interface, a specification is called a project.
+
+- Anyone can test Dataspecer locally using Docker.
+- Dataspecer can also be deployed on a server using Docker.
+
+For more information about running it with Docker, see the
+[Dataspecer GitHub repository](https://github.com/dataspecer/dataspecer?tab=readme-ov-file#docker-container).
 
 ## Project Manager
+
+In the Dataspecer interface, a specification is called a project.
 
 ![Project Manager](assets/images/správce-projektů-en.webp)
 

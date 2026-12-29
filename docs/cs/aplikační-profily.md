@@ -1,6 +1,6 @@
 
 Aplikační profil (application profile, AP) v oblasti modelování metadat je soubor pravidel a specifikací, který určuje, jak se mají používat existující metadatové standardy v konkrétním kontextu (v našem případě metadata doménového repozitáře).
-Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš repozitář, je nutné se podrobně seznámit s výchozím metadatovým modelem. [Czech Core Metadata Model (CCMM)](https://techlib.github.io/CCMM/en/).
+Než začneme v Dataspeceru vytvářet samotný aplikační profil pro náš repozitář, je nutné se podrobně seznámit s výchozím metadatovým modelem. [Czech Core Metadata Model (CCMM)](https://techlib.github.io/CCMM/en/).
 
 
 ## Co si ujasnit před vytvořením metadatového profilu pro repozitář
@@ -12,33 +12,33 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 3. Rozmyslíme si, jaké prvky z CCMM a dalších slovníků či profilů převezmeme, a jakým způsobem je budeme používat v našem profilu. Nastavíme pravidla, jak je budeme používat. Např. zda budou povinné, s jakou kardinalitou, apod. Přitom nesmíme porušit pravidla CCMM.
 
 ## Vytvoření nového aplikačního profilu
-V hlavním menu zvolte možnost „Průvodce projektem“ – Vytvořit aplikační profil.
+V hlavním menu zvolte možnost „Nová specifikace“ – Vytvořit aplikační profil.
 
 ![Nový projekt](assets/images/nový-projekt-cs.webp)
 
-Vyberte "Aplikační profil"
+Vyberte "Nová specifikace"
 
 ![Průvodce projektem](assets/images/nový-aplikační-profil-cs.webp)
 
 1. Do **URL** vložte URL specifikace, ze které chcete aplikační profil vytvořit. 
    Pokud vytváříte aplikační profil pro CCMM, vložte link na něj:
    [https://model.ccmm.cz/research-data/en/](https://model.ccmm.cz/research-data/en/).
-   Pokud už teď víte, že chcete profilovat i další specifikace, volžte na další řádky i jejich URL.
+   Pokud už teď víte, že chcete profilovat i další specifikace, vložte na další řádky i jejich URL.
    Volbu **Vybrat slovníky dle OFN** používat nebudeme.
 
-2. Nechte vybrané **Autoprofil** - vytovří se tím profil celého CCMM (případně i dalších specifikací), včetně datových struktur. V editoru modelu nebudou profily tříd a vlastností přidány na plátno - to lze udělat ručně - v profilu však budou.
+2. Nechte vybrané **Autoprofil** - vytvoří se tím profil celého CCMM (případně i dalších specifikací), včetně datových struktur. V editoru modelu nebudou profily tříd a vlastností přidány na plátno - to lze udělat ručně - v profilu však budou.
 
 3. Zadejte **Název** (např. „CCMM AP pro doménu XY“), případně **Popis**
 
 4. Vyplňte **Base IRI** – základ IRI (Internationalized Resource Identifier) prvků vašeho profilu: `https://example.com/profile/mujprofil#`
 
     **Poznámka:** Doporučujeme promyslet předem; lze jej však později upravit.
-    Záložka *profile* obsahuje všechny slovniky použité ve výchozím metadatovém modelu.
+    Záložka *profile* obsahuje všechny slovníky použité ve výchozím metadatovém modelu.
     Mohu si zobrazit co obsahuje zvolený slovník.
 
 5. Pokud chcete označit svůj projekt štítkem, můžete tak udělat v poli **Štítky**.
 
-6. Klepnutím na tlačítko **Vyvořit** se vytvoří váš aplikační profil. Tento krok vyžaduje, aby profilované specifikace byly dostupné, a může chvíli trvat
+6. Klepnutím na tlačítko **Vytvořit** se vytvoří váš aplikační profil. Tento krok vyžaduje, aby profilované specifikace byly dostupné, a může chvíli trvat.
 
 ![Informace o novém aplikačním profilu](assets/images/nový-aplikační-profil-informace-cs.webp)
 
@@ -50,7 +50,7 @@ Zde mohu odebírat nepotřebné profily tříd a vlastností, případně prohl�
 
 Pro přidání nového profilu třídy či vlastnosti je třeba najít to, co chci profilovat, a vytvořit profil tlačítkem 🧲.
 To může být profil třídy, profil atributu či profil vztahu v případě, že chci profilovat něco z existujícího aplikačního profilu.
-Zrovnatak to může být třída, atribut či vztah, pokud chci profilovat něco přímo ze slovníku.
+Zrovna tak to může být třída, atribut či vztah, pokud chci profilovat něco přímo ze slovníku.
 
 ## Přidání profilů tříd
 
@@ -60,14 +60,14 @@ Rozhodneme se, zda chceme třídu převzít tak, jak je definována ve výchozí
 
 **Name:** Pojmenování třídy.
 
-**IRI** *(International Resource Identifier)* Identifikátor třídy.
+**IRI** *(Internationalized Resource Identifier)* Identifikátor třídy.
 
 **Specialization:** Zda se jedná o specializaci jiné třídy.
 
 **Definition:** Stručný popis dané třídy. Možné uvést i v několika jazycích.  
 **Příklad:** Agent: Any entity carrying out actions with respect to the entities Catalogue and the Catalogued Resources.*
 
-**Usage note:** Poznámka k použití dané třídy. Př. "V tomto profilu se dataset pooužívá pro XYZ."
+**Usage note:** Poznámka k použití dané třídy. Př. "V tomto profilu se dataset používá pro XYZ."
 
 **External documentation:** Odkaz na externí dokumentaci popisující danou třídu.
 

@@ -49,7 +49,7 @@ Jak slovník, tak aplikační profil je tvořen v [**editoru modelu**](editor-mo
 
 [**Aplikační profil**](aplikační-profily.md) vytváříme, pokud chceme specifikovat použití částí jiných specifikací v našem konkrétním kontextu. Například pokud vytváříme aplikační profil CCMM pro konkrétní doménový repozitář.
 
-**Datové schéma** slouží pro tvrobu datových struktur přímo na základě existujících slovníků. Tuto volbu nebudeme používat.
+**Datové schéma** slouží pro tvorbu datových struktur přímo na základě existujících slovníků. Tuto volbu nebudeme používat.
 
 ## Generovaná dokumentace
 ![Dokumentace](assets/images/dokumentace.webp)

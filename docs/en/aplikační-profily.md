@@ -56,7 +56,7 @@ We decide whether we want to adopt the class as it is defined in the default met
 
 **Name:** Class naming.
 
-**IRI** *(International Resource Identifier)* Class identifier.
+**IRI** *(Internationalized Resource Identifier)* Class identifier.
 
 **Specialization:** Whether it is a specialization of another class.
 

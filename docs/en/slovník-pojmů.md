@@ -15,7 +15,7 @@ latitude = "50.087"
 ```
 Each of these data is a value assigned to its attribute.
 
-## International Resource Identifier (IRI)
+## Internationalized Resource Identifier (IRI)
 A unique identifier used to designate resources on the web, which, unlike `URI` (Uniform Resource Identifier), allows the use of characters from the full Unicode character set – including letters with diacritics, Cyrillic, Chinese characters, etc.
 IRI is used especially in the semantic web environment, RDF, ontologies, and metadata models, where it ensures globally unique and readable identification of concepts, classes, or instances.
 

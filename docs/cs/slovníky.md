@@ -2,7 +2,7 @@
 
 Slovníky obsahují identifikátory, názvy a definice tříd a pojmů.
 Slovník je třeba tvořit například pokud chceme do aplikačního profilu přidat vlastní pojmy, které nejsou součástí CCMM nebo jiného použitelného slovníku.
-V takovém případe je nadefinujeme ve svém novém slovníku, který pak použijeme v aplikačním profilu.
+V takovém případě je nadefinujeme ve svém novém slovníku, který pak použijeme v aplikačním profilu.
 
 Slovník vytvoříme jako nový projekt typu Slovník, čímž se dostaneme do [editoru modelu](editor-modelu.md).
 
@@ -16,7 +16,7 @@ To lze dělat pomocí tlačítka ➕ v příslušné záložce katalogu.
 
 ### Třídy
 Dialog pro přidání třídy nám umožní vyplnit název, identifikátor, čeho je třída specializací, definici a URL externí dokumentace třídy.
-Ta se hodí, pokud už někde existuje, ale dané specifikace nebyla tvořena v Dataspeceru.
+Ta se hodí, pokud už někde existuje, ale daná specifikace nebyla tvořena v Dataspeceru.
 ![Dialog pro novou třídu](assets/images/slovník-nová-třída.webp)
 
 Pokud URL externí dokumentace vyplníme, tak v dokumentaci aplikačního profilu, ve kterém tuto třídu použijeme, povede odkaz právě na externí dokumentaci místo dokumentace slovníku generované z Dataspeceru.

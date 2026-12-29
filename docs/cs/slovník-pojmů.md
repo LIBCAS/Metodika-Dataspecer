@@ -15,7 +15,7 @@ latitude = "50.087"
 ```
 Každý z těchto údajů je hodnotou přiřazenou ke svému atributu.
 
-## International Resource Identifier (IRI)
+## Internationalized Resource Identifier (IRI)
 Jednoznačný identifikátor sloužící k označení zdrojů na webu, který na rozdíl od `URI` (Uniform Resource Identifier) umožňuje použití znaků z plné znakové sady Unicode – tedy i písmen s diakritikou, cyrilice, čínských znaků apod.
 IRI se používá zejména v prostředí sémantického webu, RDF, ontologií a metadatových modelů, kde zajišťuje globálně unikátní a čitelnou identifikaci pojmů, tříd nebo instancí.
 
