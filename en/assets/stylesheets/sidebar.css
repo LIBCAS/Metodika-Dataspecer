@@ -1,0 +1,35 @@
+/* Keep navigation usable while the tall custom footer is visible. */
+@media screen and (min-width: 60em) {
+  .md-sidebar--secondary .md-sidebar__scrollwrap {
+    position: fixed;
+    top: 3.5rem;
+    width: 12.1rem;
+    height: auto !important;
+    max-height: calc(100vh - 7rem);
+    background: var(--md-default-bg-color);
+    z-index: 2;
+  }
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    position: fixed;
+    top: 3.5rem;
+    width: 12.1rem;
+    height: auto !important;
+    max-height: calc(100vh - 7rem);
+    background: var(--md-default-bg-color);
+    z-index: 2;
+  }
+
+  .md-footer .md-grid > .md-typeset {
+    max-width: min(60%, calc(100% - 25rem)) !important;
+  }
+}
+
+@media screen and (min-width: 60em) and (max-width: 76.249em) {
+  .md-footer .md-grid > .md-typeset {
+    max-width: calc(100% - 13rem) !important;
+    margin-left: 0 !important;
+  }
+}

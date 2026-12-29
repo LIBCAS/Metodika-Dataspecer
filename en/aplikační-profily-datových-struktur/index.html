@@ -59,6 +59,8 @@
       
     
     
+      <link rel="stylesheet" href="../assets/stylesheets/sidebar.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -591,6 +593,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Controlled Vocabularies
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../aplika%C4%8Dn%C3%AD-profily/" class="md-nav__link">
         
   
@@ -714,17 +742,17 @@
   <h1>Application Profiles of Data Structures</h1>
 
 <p>If we created a CCMM profile with the "Autoprofile" option, data structure profiles were created as well.</p>
-<p><img alt="Data structure overview" src="../assets/images/ds_ap_overview_en.webp" /></p>
+<p><img alt="Data structure overview" src="../assets/images/datová-struktura-přehled-en.webp" /></p>
 <p>We use these so that the resulting XML schemas are also structurally compatible with those in CCMM.
 When viewing a specific structure, we can see the <code>[Structure profile]</code> tag, which indicates that this data structure is a profile of an existing data structure (from CCMM).
 Specifically, XML instances of these extended data structures should be valid against the original CCMM XSD, which, however, will not validate any extension.
 XSDs generated from the data structure profile then validate CCMM including extensions.</p>
-<p><img alt="Data structure profile" src="../assets/images/ds_ap_structure_en.webp" /></p>
+<p><img alt="Data structure profile" src="../assets/images/datová-struktura-profil-en.webp" /></p>
 <p>In a data structure profile, we can add new items from the current application profile, extending the CCMM data structure at that point. Optional items can also be removed.
 New items are marked with <code>[New in profile]</code>.</p>
-<p><img alt="New item in a data structure profile" src="../assets/images/ds_ap_new_value_en.webp" /></p>
+<p><img alt="New item in a data structure profile" src="../assets/images/datová-struktura-nová-hodnota-en.webp" /></p>
 <p>For the extended data structure, we also set a custom prefix and XML namespace.</p>
-<p><img alt="Data structure profile namespace" src="../assets/images/ds_ap_namespace_en.webp" /></p>
+<p><img alt="Data structure profile namespace" src="../assets/images/datová-struktura-jmenný-prostor-en.webp" /></p>
 <p>When generating the resulting documentation, we get 2 XML schemas for each data structure profile:</p>
 <p>An XML schema with the CCMM <code>targetNamespace</code>, e.g. <code>https://schema.ccmm.cz/research-data/1.1</code>, where, before the <code>&lt;xs:any&gt;</code> placeholder, our specified extension referencing the extension XML schema is used.</p>
 <div class="language-xml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">&lt;xs:schema</span><span class="w"> </span><span class="na">xmlns:xs=</span><span class="s">"http://www.w3.org/2001/XMLSchema"</span><span class="w"> </span>
@@ -742,7 +770,7 @@ New items are marked with <code>[New in profile]</code>.</p>
 </span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">            </span><span class="nt">&lt;xs:element</span><span class="w"> </span><span class="na">ref=</span><span class="s">"ccmm-ap:additional_publication_year"</span><span class="nt">/&gt;</span>
 </span></code></pre></div>
 <p>An extension XML schema with the extension namespace, referenced from the previous XSD.</p>
-<p><img alt="XSD extension of a data structure profile" src="../assets/images/ds_ap_xsd_extension_cs.webp" /></p>
+<p><img alt="XSD extension of a data structure profile" src="../assets/images/datová-struktura-rozšíření-xsd.webp" /></p>
 
 
 

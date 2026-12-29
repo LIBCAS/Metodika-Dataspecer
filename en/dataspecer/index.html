@@ -59,6 +59,8 @@
       
     
     
+      <link rel="stylesheet" href="../assets/stylesheets/sidebar.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -682,6 +684,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Controlled Vocabularies
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../aplika%C4%8Dn%C3%AD-profily/" class="md-nav__link">
         
   
@@ -861,28 +889,30 @@ Based on these, it is also possible to derive other technical artifacts, especia
 You can try the application on the <a href="https://demo.dataspecer.com/">demo instance</a>.
 In the Dataspecer interface, a specification is called a project.</p>
 <h2 id="project-manager">Project Manager<a class="headerlink" href="#project-manager" title="Permanent link">&para;</a></h2>
-<p><img alt="Project Manager" src="../assets/images/manager_eng.webp" /></p>
+<p><img alt="Project Manager" src="../assets/images/správce-projektů-en.webp" /></p>
 <p>The basic interface is the project manager.
 Each vocabulary and each application profile is a separate project.
 You can click on a project to see its internal structure, but we won't need that.</p>
 <h2 id="project-options">Project Options<a class="headerlink" href="#project-options" title="Permanent link">&para;</a></h2>
-<p><img alt="Project Options" src="../assets/images/další_možnosti_eng.webp" /></p>
+<p><img alt="Project Options" src="../assets/images/další-možnosti-en.webp" /></p>
 <ul>
 <li><strong>Export specification</strong> downloads the specification of the created vocabulary/application profile as a zip archive for web publication, e.g., on <a href="https://pages.github.com">GitHub Pages</a>.</li>
 <li><strong>Show documentation (cs/en)</strong> displays a preview of the documentation for the created specification in English or Czech, see <a href="#generated-documentation">generated documentation</a>.</li>
 <li><strong>Edit documentation template</strong> Opens an HTML editor where you can edit the appearance of the template for creating documentation. It uses the <a href="https://respec.org/docs/">ReSpec</a> system.</li>
-<li><strong>Import from URL</strong> allows adding an existing vocabulary or application profile created in Dataspecer to the current specification.</li>
-<li><strong>Backup to file</strong> downloads a backup of the project as a ZIP archive, which can be uploaded again to any Dataspecer instance using the Import button. However, you cannot upload a backup to an instance where the imported project already exists.</li>
-<li><strong>Duplicate</strong> Creates a copy of the project.</li>
+<li><strong>Profile dataspec from URL</strong> allows adding an existing vocabulary or application profile created in Dataspecer to the current specification for profiling.</li>
+<li><strong>Controlled vocabularies</strong> lets you identify controlled vocabularies for use in the specification.</li>
+<li><strong>Backup to file</strong> downloads a backup of the project as a ZIP archive, which can be uploaded again to any Dataspecer instance using the <strong>Import</strong> button. However, before restoring a backup in an instance where the project already exists, it needs to be deleted. We recommend archiving this backup in the specification's Git repository after every major change.</li>
+<li><strong>Clone project</strong> creates a copy of the project.</li>
 <li><strong>Rename</strong> renames the project.</li>
+<li><strong>Edit tags</strong> lets you edit the project's colored tags.</li>
 <li><strong>Edit data model</strong> is used for debugging, we won't need it.</li>
 <li><strong>Delete</strong> deletes the project.</li>
 </ul>
 <h2 id="new-specification">New Specification<a class="headerlink" href="#new-specification" title="Permanent link">&para;</a></h2>
-<p>To create a new specification, click on the Project Guide button.
-<img alt="New Project" src="../assets/images/nový_projekt_eng.webp" /></p>
+<p>To create a new specification, click the New dataspec button.
+<img alt="New Project" src="../assets/images/nový-projekt-en.webp" /></p>
 <p>And choose one of the options:
-<img alt="Project Guide" src="../assets/images/průvodce_projektem_eng.webp" /></p>
+<img alt="New Specification" src="../assets/images/průvodce-projektem-en.webp" /></p>
 <p>Both vocabulary and application profile are created in the <a href="../editor-modelu/"><strong>model editor</strong></a>.</p>
 <p><a href="../slovníky/"><strong>Vocabulary</strong></a> is created when we need to define new concepts - classes and properties.</p>
 <p><a href="../aplikační-profily/"><strong>Application Profile</strong></a> is created when we want to specify the use of parts of other specifications in our specific context. For example, when creating a CCMM application profile for a specific domain repository.</p>

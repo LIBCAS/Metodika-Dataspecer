@@ -59,6 +59,8 @@
       
     
     
+      <link rel="stylesheet" href="../assets/stylesheets/sidebar.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -591,6 +593,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Řízené slovníky
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../aplika%C4%8Dn%C3%AD-profily/" class="md-nav__link">
         
   
@@ -714,17 +742,17 @@
   <h1>Aplikační profily datových struktur</h1>
 
 <p>Pokud jsme vytvořili profil CCMM s možností "Autoprofile", vytvořily se nám i profily datových struktur.</p>
-<p><img alt="Přehled datových struktur" src="../assets/images/ds_ap_overview_cs.webp" /></p>
+<p><img alt="Přehled datových struktur" src="../assets/images/datová-struktura-přehled-cs.webp" /></p>
 <p>Ty využijeme proto, aby výsledná XML schémata byla i strukturálně kompatibilní s těmi v CCMM.
 Při pohledu na konkrétní strukturu uvidíme tag <code>[Structure profile]</code>, který říká, že tato datová struktura je profilem existující datové struktury (z CCMM).
 Konkrétně pak XML instance takto rozšířených datových struktur by měly být validní podle originálního CCMM XSD, které však nebude validovat případné rozšíření.
 XSD vygenerovaná z profilu datové struktury pak budou validovat CCMM včetně rozšíření.</p>
-<p><img alt="Profil datové struktury" src="../assets/images/ds_ap_structure_cs.webp" /></p>
+<p><img alt="Profil datové struktury" src="../assets/images/datová-struktura-profil-cs.webp" /></p>
 <p>Do profilu datové struktury můžeme přidávat nové položky z aktuálního aplikačního profilu, rozšiřující v daném místě datovou strukturu CCMM. Nepovinné položky můžeme i odebírat.
 Nové položky uvidíme se značkou <code>[New in profile]</code>.</p>
-<p><img alt="Nová položka v profilu datové struktury" src="../assets/images/ds_ap_new_value_cs.webp" /></p>
+<p><img alt="Nová položka v profilu datové struktury" src="../assets/images/datová-struktura-nová-hodnota-cs.webp" /></p>
 <p>Rozšířené datové struktuře také nastavíme vlastní prefix a XML namespace.</p>
-<p><img alt="Namespace profilu datové struktury" src="../assets/images/ds_ap_namespace_cs.webp" /></p>
+<p><img alt="Namespace profilu datové struktury" src="../assets/images/datová-struktura-jmenný-prostor-cs.webp" /></p>
 <p>Při generování výsledné dokumentace dostaneme ke každému profilu datové struktury 2 XML schémata:</p>
 <p>XML schéma s targetNamespace CCMM, např. <code>https://schema.ccmm.cz/research-data/1.1</code>, kde před placeholderem <code>&lt;xs:any&gt;</code> bude použito námi specifikované rozšíření odkazující na rozšiřující XML schéma.</p>
 <div class="language-xml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">&lt;xs:schema</span><span class="w"> </span><span class="na">xmlns:xs=</span><span class="s">"http://www.w3.org/2001/XMLSchema"</span><span class="w"> </span>
@@ -742,7 +770,7 @@ Nové položky uvidíme se značkou <code>[New in profile]</code>.</p>
 </span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">      </span><span class="nt">&lt;xs:element</span><span class="w"> </span><span class="na">ref=</span><span class="s">"ccmm-ap:additional_publication_year"</span><span class="nt">/&gt;</span>
 </span></code></pre></div>
 <p>Rozšiřující XML schéma s namespace rozšíření, odkazované z minulého XSD.</p>
-<p><img alt="XSD rozšíření profilu datové struktury" src="../assets/images/ds_ap_xsd_extension_cs.webp" /></p>
+<p><img alt="XSD rozšíření profilu datové struktury" src="../assets/images/datová-struktura-rozšíření-xsd.webp" /></p>
 
 
 

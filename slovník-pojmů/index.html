@@ -57,6 +57,8 @@
       
     
     
+      <link rel="stylesheet" href="../assets/stylesheets/sidebar.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -589,6 +591,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Řízené slovníky
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../aplika%C4%8Dn%C3%AD-profily/" class="md-nav__link">
         
   
@@ -766,10 +794,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rizeny-slovnik" class="md-nav__link">
+  <a href="#rizene-slovniky" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Řízený slovník
+        Řízené slovníky
       </span>
     </span>
   </a>
@@ -935,10 +963,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rizeny-slovnik" class="md-nav__link">
+  <a href="#rizene-slovniky" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Řízený slovník
+        Řízené slovníky
       </span>
     </span>
   </a>
@@ -1046,15 +1074,14 @@ IRI se používá zejména v prostředí sémantického webu, RDF, ontologií a 
 <div class="language-turtle highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nn">ex</span><span class="p">:</span><span class="nt">JanNovak</span> <span class="nn">schema</span><span class="p">:</span><span class="nt">jobTitle</span> <span class="s">"analytik"</span>
 </span></code></pre></div>
 říká, že Jan Novák má pracovní pozici „analytik".</p>
-<h2 id="rizeny-slovnik">Řízený slovník<a class="headerlink" href="#rizeny-slovnik" title="Permanent link">&para;</a></h2>
-<p>Řízené slovníky určují povolené hodnoty, které lze použít pro danou třídu či atribut (např. výběrem z hodnot ve vkládacím formuláři při vytváření záznamu). Systémy obvykle pracují s více řízenými slovníky, z nichž každý pokrývá jinou oblast popisu. Řízené slovníky se používají proto, aby byl popis dat jednotný, srozumitelný a strojově zpracovatelný.</p>
-<p>Příklady řízených slovníků:</p>
-<p>Typ zdroje </p>
-<p>Jazyk – standardizované jazykové kódy</p>
-<p>Formát souboru – např. PDF, CSV, XML</p>
-<p>MIME typ – např. application/pdf, text/csv</p>
-<p>Přístupová práva – např. veřejný, omezený, neveřejný</p>
-<p>Některé řízené slovníky mohou být přebírány z externích autorit, jiné jsou spravovány lokálně a průběžně aktualizovány podle potřeb dané domény.</p>
+<h2 id="rizene-slovniky">Řízené slovníky<a class="headerlink" href="#rizene-slovniky" title="Permanent link">&para;</a></h2>
+<p>Jsou známé také jako číselníky.
+Jedná se o výčty hodnot pro nějakou vlastnost, např. Kontinenty, Země, Frekvence apod.
+Mohou být ploché i hierarchické, pak se jedná o taxonomie.
+Jejich životní cyklus je jiný než životní cyklus specifikace, ve které jsou použity, typicky jsou aktualizovány častěji.
+Často jsou publikovány jako otevřená data.</p>
+<p>Některé řízené slovníky mohou být přebírány z externích autorit, jiné jsou spravovány lokálně a průběžně aktualizovány podle potřeb dané domény.
+Typicky se jedná o slovníky modelované pomocí <a href="https://www.w3.org/TR/skos-reference/">Simple Knowledge Organization System (SKOS)</a>.</p>
 <h2 id="semanticke-datove-specifikace">Sémantické datové specifikace<a class="headerlink" href="#semanticke-datove-specifikace" title="Permanent link">&para;</a></h2>
 <p>Sémantická datová specifikace je formální popis datové struktury, který kromě technické definice dat (např. typy, atributy, vztahy) zahrnuje také význam těchto dat v konkrétním doménovém kontextu. Cílem je zajistit jednoznačnou interpretaci a správné porozumění datům napříč různými systémy, organizacemi i uživateli. Taková specifikace často využívá standardy jako ontologie, datové slovníky nebo modely typu <code>RDF</code>/<code>OWL</code>, které umožňují propojení dat s jejich sémantikou a tím podporují interoperabilitu, validaci a automatizované zpracování.</p>
 <h2 id="slovnik">Slovník<a class="headerlink" href="#slovnik" title="Permanent link">&para;</a></h2>

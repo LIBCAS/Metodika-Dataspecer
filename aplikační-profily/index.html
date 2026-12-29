@@ -12,7 +12,7 @@
       
       
       
-        <link rel="prev" href="../slovn%C3%ADky/">
+        <link rel="prev" href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/">
       
       
         <link rel="next" href="../aplika%C4%8Dn%C3%AD-profily-datov%C3%BDch-struktur/">
@@ -58,6 +58,8 @@
         <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
+    
+      <link rel="stylesheet" href="../assets/stylesheets/sidebar.css">
     
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
@@ -588,6 +590,32 @@
       
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Řízené slovníky
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -887,15 +915,16 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 </ol>
 <h2 id="vytvoreni-noveho-aplikacniho-profilu">Vytvoření nového aplikačního profilu<a class="headerlink" href="#vytvoreni-noveho-aplikacniho-profilu" title="Permanent link">&para;</a></h2>
 <p>V hlavním menu zvolte možnost „Průvodce projektem“ – Vytvořit aplikační profil.</p>
-<p><img alt="Nový projekt" src="../assets/images/nový_projekt.webp" /></p>
+<p><img alt="Nový projekt" src="../assets/images/nový-projekt-cs.webp" /></p>
 <p>Vyberte "Aplikační profil"</p>
-<p><img alt="Průvodce projektem" src="../assets/images/nový_ap.webp" /></p>
+<p><img alt="Průvodce projektem" src="../assets/images/nový-aplikační-profil-cs.webp" /></p>
 <ol>
 <li>
 <p>Do <strong>URL</strong> vložte URL specifikace, ze které chcete aplikační profil vytvořit. 
    Pokud vytváříte aplikační profil pro CCMM, vložte link na něj:
-   <a href="https://techlib.github.io/CCMM/en/">https://techlib.github.io/CCMM/en/</a>.
-   Pokud už teď víte, že chcete profilovat i další specifikace, volžte na další řádky i jejich URL.</p>
+   <a href="https://model.ccmm.cz/research-data/en/">https://model.ccmm.cz/research-data/en/</a>.
+   Pokud už teď víte, že chcete profilovat i další specifikace, volžte na další řádky i jejich URL.
+   Volbu <strong>Vybrat slovníky dle OFN</strong> používat nebudeme.</p>
 </li>
 <li>
 <p>Nechte vybrané <strong>Autoprofil</strong> - vytovří se tím profil celého CCMM (případně i dalších specifikací), včetně datových struktur. V editoru modelu nebudou profily tříd a vlastností přidány na plátno - to lze udělat ručně - v profilu však budou.</p>
@@ -904,14 +933,19 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 <p>Zadejte <strong>Název</strong> (např. „CCMM AP pro doménu XY“), případně <strong>Popis</strong></p>
 </li>
 <li>
-<p>Vyplňte <strong>Base IRI</strong> – základ IRI (Internationalized Resource Identifier),<br />
-   prvků vašeho profilu: <code>https://example.com/profile/mujprofil#</code></p>
-</li>
-</ol>
+<p>Vyplňte <strong>Base IRI</strong> – základ IRI (Internationalized Resource Identifier) prvků vašeho profilu: <code>https://example.com/profile/mujprofil#</code></p>
 <p><strong>Poznámka:</strong> Doporučujeme promyslet předem; lze jej však později upravit.
 Záložka <em>profile</em> obsahuje všechny slovniky použité ve výchozím metadatovém modelu.
 Mohu si zobrazit co obsahuje zvolený slovník.</p>
-<p><img alt="Informace o novém aplikačním profilu" src="../assets/images/nový_ap_info.webp" /></p>
+</li>
+<li>
+<p>Pokud chcete označit svůj projekt štítkem, můžete tak udělat v poli <strong>Štítky</strong>.</p>
+</li>
+<li>
+<p>Klepnutím na tlačítko <strong>Vyvořit</strong> se vytvoří váš aplikační profil. Tento krok vyžaduje, aby profilované specifikace byly dostupné, a může chvíli trvat</p>
+</li>
+</ol>
+<p><img alt="Informace o novém aplikačním profilu" src="../assets/images/nový-aplikační-profil-informace-cs.webp" /></p>
 <p>Po vytvoření nového aplikačního profilu se otevře editor modelu.</p>
 <p>Záložka <em>Profiles</em> obsahuje všechny profily tříd a vlastností z aplikačních profilů v hierarchii.</p>
 <p>Zde mohu odebírat nepotřebné profily tříd a vlastností, případně prohlížet existující.</p>
@@ -929,8 +963,10 @@ Zrovnatak to může být třída, atribut či vztah, pokud chci profilovat něco
 <p><strong>Usage note:</strong> Poznámka k použití dané třídy. Př. "V tomto profilu se dataset pooužívá pro XYZ."</p>
 <p><strong>External documentation:</strong> Odkaz na externí dokumentaci popisující danou třídu.</p>
 <p><strong>Role:</strong> Určím zda bude role hlavní (main) nebo podpůrná (supportive). Hlavní role jsou důležité prvky metadatového profilu př. dataset, katalog. Podpůrná zahrnuje méně důležité např. téma. Role se nedědí mezi profily.</p>
+<p><img alt="Přiřazení řízeného slovníku" src="../assets/images/řízený-slovník-přiřazení-cs.webp" /></p>
+<p><strong>Controlled vocabularies:</strong> Zde lze danému profilu třídy přiřazovat řízené slovníky, ze kterých musí pocházet instance dané třídy. Lze přiřadit více řízených slovníků. U každého řízenému slovníku lze určit, zda položky z něj zde být použity musí (<strong>MUST</strong>), musí být použita alespoň jedna (<strong>AT LEAST ONE</strong>), zda je použití řízeného slovníku doporučené (<strong>RECOMMENDED</strong>) nebo pouze zmíněno jako možnost (<strong>MAY</strong>).</p>
 <h2 id="pridani-profilu-atributu">Přidání profilů atributů<a class="headerlink" href="#pridani-profilu-atributu" title="Permanent link">&para;</a></h2>
-<p><img alt="Profil atributu" src="../assets/images/add_attribute.webp" /></p>
+<p><img alt="Profil atributu" src="../assets/images/přidání-atributu.webp" /></p>
 <p>U profilů tříd je možné přidat profily atributů.
 To uděláme nejlépe nalezením atributu či profilu atributu v katalogu a kliknutím na 🧲.
 Alternativně mohu profil atributu přidat symbolem ➕ (plus) u profilu třídy na plátně, je pak ale třeba říct, čeho nový profil atributu je profilem.</p>
@@ -953,7 +989,7 @@ Alternativně mohu profil atributu přidat symbolem ➕ (plus) u profilu třídy
 </ol>
 <h2 id="pridani-profilu-vztahu-mezi-tridami">Přidání profilů vztahů mezi třídami<a class="headerlink" href="#pridani-profilu-vztahu-mezi-tridami" title="Permanent link">&para;</a></h2>
 <p>V části <em>Relationship</em> přidáme profil vztahu mezi třídami profilující vztah ze slovníku.
-<img alt="Profil vztahu" src="../assets/images/relationship_profile.webp" /></p>
+<img alt="Profil vztahu" src="../assets/images/profil-vztahu.webp" /></p>
 <p>Zde musíme specifikovat, které profily tříd jsou <strong>domain</strong> a <strong>range</strong>.</p>
 <p><strong>Cardinality</strong>
 Určuje kolikrát může nebo musí být určitý vztah nebo vlastnost mezi dvěma třídami použit. Jinak řečeno, popisuje počet výskytů, které jsou povolené nebo požadované mezi objekty.</p>

@@ -59,6 +59,8 @@
       
     
     
+      <link rel="stylesheet" href="../assets/stylesheets/sidebar.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -671,6 +673,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Controlled Vocabularies
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../aplika%C4%8Dn%C3%AD-profily/" class="md-nav__link">
         
   
@@ -835,7 +863,7 @@
 
 <h1 id="model-editor">Model Editor<a class="headerlink" href="#model-editor" title="Permanent link">&para;</a></h1>
 <p>The model editor has three basic parts - Model catalog on the left, canvas on the right, and control panel at the top.
-<img alt="Model Editor" src="../assets/images/cme.webp" /></p>
+<img alt="Model Editor" src="../assets/images/editor-modelu.webp" /></p>
 <p>In the model editor, both <a href="../slovníky/">Vocabularies</a>, containing definitions of classes and properties, and <a href="../aplikační-profily/">Application Profiles</a>, containing profiles of classes and profiles of properties, are edited.
 Theoretically, one model can be a combination of both, but we do not recommend this methodologically.</p>
 <h2 id="catalog">Catalog<a class="headerlink" href="#catalog" title="Permanent link">&para;</a></h2>
@@ -848,17 +876,17 @@ The catalog shows loaded vocabularies and application profiles, lists of classes
 <p><strong>Attributes</strong> <a href="../slovník-pojmů/#attribute">Attributes</a> are properties of individual classes.</p>
 <p><strong>Profiles</strong> Here we see all elements added to the created <a href="../slovník-pojmů/#application-profile">Application Profile</a>.</p>
 <p><strong>Generalizations</strong>
-Contains a list of specialization relationships.</p>
+Contains a list of specialization relationships in vocabularies.</p>
 <h2 id="control-panel">Control Panel<a class="headerlink" href="#control-panel" title="Permanent link">&para;</a></h2>
 <p>In the control panel, the most important element is the option to save work (💾 Save button), or save and leave the editor (💾👋 Save and leave button).
 Work needs to be saved regularly, there is no automatic saving in Dataspecer.</p>
-<p><img alt="Save" src="../assets/images/save.webp" /></p>
+<p><img alt="Save" src="../assets/images/uložení.webp" /></p>
 <h2 id="canvas">Canvas<a class="headerlink" href="#canvas" title="Permanent link">&para;</a></h2>
 <p>On the right side is the canvas displaying the current diagram (view) showing model elements and relationships between them.
 There can be multiple diagrams in one specification, they are created and switched in the control panel at the top.</p>
-<p><img alt="Visual Model" src="../assets/images/modelvizualni.webp" /></p>
+<p><img alt="Visual Model" src="../assets/images/vizuální-model-v-editoru.webp" /></p>
 <p>In the layout section, it is possible to set how the visual model will be displayed.</p>
-<p><img alt="Layout" src="../assets/images/layout.webp" /></p>
+<p><img alt="Layout" src="../assets/images/rozvržení.webp" /></p>
 
 
 

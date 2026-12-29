@@ -59,6 +59,8 @@
       
     
     
+      <link rel="stylesheet" href="../assets/stylesheets/sidebar.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -693,6 +695,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../%C5%99%C3%ADzen%C3%A9-slovn%C3%ADky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Řízené slovníky
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../aplika%C4%8Dn%C3%AD-profily/" class="md-nav__link">
         
   
@@ -890,28 +918,30 @@ Na jejich základě je možné také odvozovat další technické artefakty, zej
 <a href="https://github.com/dataspecer/dataspecer?tab=readme-ov-file#docker-container">GitHubu Dataspeceru</a>.</p>
 <h2 id="spravce-projektu">Správce projektů<a class="headerlink" href="#spravce-projektu" title="Permanent link">&para;</a></h2>
 <p>V rozhraní Dataspecer se specifikaci říká projekt.
-<img alt="Správce projektů" src="../assets/images/manager.webp" /></p>
+<img alt="Správce projektů" src="../assets/images/správce-projektů-cs.webp" /></p>
 <p>Základním rozhraním je správce projektů.
 Každý slovník a každý aplikační profil je samostatným projektem.
 Projekt lze rozkliknout a vidět jeho vnitřní strukturu, to však nebudeme potřebovat.</p>
 <h2 id="moznosti-projektu">Možnosti projektu<a class="headerlink" href="#moznosti-projektu" title="Permanent link">&para;</a></h2>
-<p><img alt="Možnosti projektu" src="../assets/images/další_možnosti.webp" /></p>
+<p><img alt="Možnosti projektu" src="../assets/images/další-možnosti-cs.webp" /></p>
 <ul>
 <li><strong>Exportovat specifikaci</strong> stáhne specifikaci vytvořeného slovníku/aplikačního profilu ve formě zip archivu k publikaci na webu, např. na <a href="https://pages.github.com">GitHub Pages</a>.</li>
 <li><strong>Zobrazit dokumentaci (cs/en)</strong> zobrazí náhled dokumentace k vytvořené specifikaci v angličtině či češtině, viz <a href="#generovana-dokumentace">generovaná dokumentace</a>.</li>
 <li><strong>Upravit šablonu dokumentace</strong> Otevře se HTML editor, kde lze editovat vzhled šablony vytvářené dokumentace. Ta využívá systém <a href="https://respec.org/docs/">ReSpec</a>.</li>
-<li><strong>Importovat z URL</strong> umožní přidat existující slovník či aplikační profil vytvořený v Dataspeceru do aktuální specifikace.</li>
-<li><strong>Zálohovat do souboru</strong> stáhne zálohu projektu ve formě ZIP archivu, který lze na libovolné Dataspecer instanci opět nahrát pomocí tlačítka Import. Nelze však takto nahrát zálohu na instanci, kde již importovaný projekt existuje.</li>
-<li><strong>Duplikovat</strong> Vytvoří kopii projektu.   </li>
-<li><strong>Rename</strong> přejmenuje projekt.  </li>
+<li><strong>Profilovat specifikaci z URL</strong> umožní přidat existující slovník či aplikační profil vytvořený v Dataspeceru pro profilování do aktuální specifikace.</li>
+<li><strong>Řízené slovníky</strong> umožňuje identifikovat řízené slovníky pro použití ve specifikaci.</li>
+<li><strong>Zálohovat do souboru</strong> stáhne zálohu projektu ve formě ZIP archivu, který lze na libovolné Dataspecer instanci opět nahrát pomocí tlačítka <strong>Import</strong>. Nelze však takto nahrát zálohu na instanci, kde již importovaný projekt existuje. Tuto zálohu doporučujeme archivovat v Git repozitáři specifikace při každé větší změně.</li>
+<li><strong>Klonovat projekt</strong> Vytvoří kopii projektu.</li>
+<li><strong>Přejmenovat</strong> přejmenuje projekt.</li>
+<li><strong>Upravit štítky</strong> umožňuje upravovat barevné štítky projektu.</li>
 <li><strong>Upravit data modelu</strong> slouží pro debugování, nebudeme potřebovat.</li>
 <li><strong>Odstranit</strong> vymaže projekt.</li>
 </ul>
 <h2 id="nova-specifikace">Nová specifikace<a class="headerlink" href="#nova-specifikace" title="Permanent link">&para;</a></h2>
-<p>Pro vytvoření nové specifikace klikneme na tlačítko Průvodce projektem.
-<img alt="Nový projekt" src="../assets/images/nový_projekt.webp" /></p>
+<p>Pro vytvoření nové specifikace klikneme na tlačítko Nová specifikace.
+<img alt="Nový projekt" src="../assets/images/nový-projekt-cs.webp" /></p>
 <p>A zvolíme jednu z možností:
-<img alt="Průvodce projektem" src="../assets/images/průvodce_projektem.webp" /></p>
+<img alt="Nová specifikace" src="../assets/images/průvodce-projektem-cs.webp" /></p>
 <p>Jak slovník, tak aplikační profil je tvořen v <a href="../editor-modelu/"><strong>editoru modelu</strong></a>.</p>
 <p><a href="../slovníky/"><strong>Slovník</strong></a> vytváříme v případě, že potřebujeme definovat nové pojmy - třídy a vlastnosti.</p>
 <p><a href="../aplikační-profily/"><strong>Aplikační profil</strong></a> vytváříme, pokud chceme specifikovat použití částí jiných specifikací v našem konkrétním kontextu. Například pokud vytváříme aplikační profil CCMM pro konkrétní doménový repozitář.</p>
