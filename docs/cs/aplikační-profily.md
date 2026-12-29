@@ -75,7 +75,7 @@ Rozhodneme se, zda chceme třídu převzít tak, jak je definována ve výchozí
 
 ![Přiřazení řízeného slovníku](assets/images/řízený-slovník-přiřazení-cs.webp)
 
-**Controlled vocabularies:** Zde lze danému profilu třídy přiřazovat řízené slovníky, ze kterých musí pocházet instance dané třídy. Lze přiřadit více řízených slovníků. U každého řízenému slovníku lze určit, zda položky z něj zde být použity musí (**MUST**), musí být použita alespoň jedna (**AT LEAST ONE**), zda je použití řízeného slovníku doporučené (**RECOMMENDED**) nebo pouze zmíněno jako možnost (**MAY**).
+**Controlled vocabularies:** Zde lze danému profilu třídy přiřazovat řízené slovníky, ze kterých musí pocházet instance dané třídy. Lze přiřadit více řízených slovníků. U každého řízeného slovníku lze určit, zda položky z něj zde být použity musí (**MUST**), musí být použita alespoň jedna (**AT LEAST ONE**), zda je použití řízeného slovníku doporučené (**RECOMMENDED**) nebo pouze zmíněno jako možnost (**MAY**).
 
 ## Přidání profilů atributů
 

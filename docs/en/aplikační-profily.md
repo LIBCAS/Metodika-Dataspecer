@@ -73,11 +73,12 @@ We decide whether we want to adopt the class as it is defined in the default met
 
 **Controlled vocabularies:** Here you can assign controlled vocabularies to the class profile, specifying where instances of the class must come from. Multiple controlled vocabularies can be assigned. For each one, specify whether its entries must be used (**MUST**), at least one entry must be used (**AT LEAST ONE**), its use is recommended (**RECOMMENDED**), or it is merely mentioned as an option (**MAY**).
 
-On the left I see the catalog - classes in the application profile. Added ones are colored green. On the right is the visual model where I see
+On the left is the catalog - classes in the application profile. Added ones are colored green. On the right is the visual model where I see
 ![Class Display](assets/images/katalog-vizuální-model.webp)
 
 ## ▶️ Adding attributes
 For classes, it is then necessary to add attributes.
+
 1. I add an attribute with the plus symbol.
 
 2. Define what you are based on **Profile of** and for which class you define the attribute **Domain**.
@@ -88,9 +89,11 @@ For classes, it is then necessary to add attributes.
 Now we add another class to our profile (funding reference).
 In the relationship section, I add a relationship between these classes (has funding reference).
 ![Relationship](assets/images/profil-vztahu.webp)
+
 1. I add an attribute with the plus symbol.
 
 2. Define what you are based on **Profile of** and for which class you define the attribute **Domain**
+
 **Cardinality**
 Determines how many times a certain relationship or property between two classes can or must be used. In other words, it describes the number of occurrences that are allowed or required between objects.
 

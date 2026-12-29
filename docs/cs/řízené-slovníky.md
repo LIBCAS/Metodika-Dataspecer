@@ -28,7 +28,7 @@ Tyto údaje budou využity v generované dokumentaci a v datových schématech.
 ![Přiřazení řízeného slovníku](assets/images/řízený-slovník-přiřazení-cs.webp)
 
 Danému profilu třídy jsou přiřazené řízené slovníky, ze kterých musí pocházet instance dané třídy.
-Lze přiřadit více řízených slovníků. U každého řízenému slovníku lze určit, zda položky z něj zde být použity musí (**MUST**), musí být použita alespoň jedna (**AT LEAST ONE**), zda je použití řízeného slovníku doporučené (**RECOMMENDED**) nebo pouze zmíněno jako možnost (**MAY**).
+Lze přiřadit více řízených slovníků. U každého řízeného slovníku lze určit, zda položky z něj zde být použity musí (**MUST**), musí být použita alespoň jedna (**AT LEAST ONE**), zda je použití řízeného slovníku doporučené (**RECOMMENDED**) nebo pouze zmíněno jako možnost (**MAY**).
 
 ## Použití řízených slovníků v datových strukturách a schématech
 V datových strukturách tam, kde jsou jako hodnoty vazeb použity profily tříd s přiřazenými řízenými slovníky, se tato informace použije pro validaci jejich správného užití.
