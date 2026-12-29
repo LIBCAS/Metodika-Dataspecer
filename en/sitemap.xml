@@ -37,6 +37,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://libcas.github.io/Metodika-Dataspecer/editor-modelu/" />
   </url>
   <url>
+    <loc>https://libcas.github.io/Metodika-Dataspecer/en/propagace-zm%C4%9Bn/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://libcas.github.io/Metodika-Dataspecer/propagace-zm%C4%9Bn/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://libcas.github.io/Metodika-Dataspecer/en/propagace-zm%C4%9Bn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://libcas.github.io/Metodika-Dataspecer/propagace-zm%C4%9Bn/" />
+  </url>
+  <url>
     <loc>https://libcas.github.io/Metodika-Dataspecer/en/slovn%C3%ADk-pojm%C5%AF/</loc>
     <xhtml:link rel="alternate" hreflang="cs" href="https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://libcas.github.io/Metodika-Dataspecer/en/slovn%C3%ADk-pojm%C5%AF/" />
