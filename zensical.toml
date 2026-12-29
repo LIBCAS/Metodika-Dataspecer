@@ -22,6 +22,7 @@ nav = [
   { "Slovníky" = "slovníky.md" },
   { "Řízené slovníky" = "řízené-slovníky.md" },
   { "Aplikační profily" = "aplikační-profily.md" },
+  { "Propagace změn" = "propagace-změn.md" },
   { "Aplikační profily datových struktur" = "aplikační-profily-datových-struktur.md" },
   { "Slovník pojmů" = "slovník-pojmů.md" },
 ]
@@ -38,6 +39,7 @@ nav = [
   { "Vocabularies" = "slovníky.md" },
   { "Controlled Vocabularies" = "řízené-slovníky.md" },
   { "Application Profiles" = "aplikační-profily.md" },
+  { "Change Propagation" = "propagace-změn.md" },
   { "Application Profiles of Data Structures" = "aplikační-profily-datových-struktur.md" },
   { "Glossary" = "slovník-pojmů.md" },
 ]

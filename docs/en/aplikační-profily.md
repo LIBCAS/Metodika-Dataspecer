@@ -47,6 +47,8 @@ In the main menu, choose "New dataspec", then select "Application Profile".
 
 After creating a new application profile, the application profile editor opens.
 
+For instructions on updating a profiled specification, see [Change Propagation](propagace-změn.md).
+
 The *profile* tab contains all elements used in the default metadata model.
 
 I choose an item that I want to add to my application profile (e.g., Agent).  

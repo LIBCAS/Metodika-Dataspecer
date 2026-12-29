@@ -44,6 +44,8 @@ Vyberte "Nová specifikace"
 
 Po vytvoření nového aplikačního profilu se otevře editor modelu.
 
+Postup při aktualizaci profilované specifikace popisuje část [Propagace změn](propagace-změn.md).
+
 Záložka *Profiles* obsahuje všechny profily tříd a vlastností z aplikačních profilů v hierarchii.
 
 Zde mohu odebírat nepotřebné profily tříd a vlastností, případně prohlížet existující.
