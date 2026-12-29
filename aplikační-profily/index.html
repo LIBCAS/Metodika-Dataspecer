@@ -900,7 +900,7 @@
   <h1>Aplikační profily</h1>
 
 <p>Aplikační profil (application profile, AP) v oblasti modelování metadat je soubor pravidel a specifikací, který určuje, jak se mají používat existující metadatové standardy v konkrétním kontextu (v našem případě metadata doménového repozitáře).
-Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš repozitář, je nutné se podrobně seznámit s výchozím metadatovým modelem. <a href="https://techlib.github.io/CCMM/en/">Czech Core Metadata Model (CCMM)</a>.</p>
+Než začneme v Dataspeceru vytvářet samotný aplikační profil pro náš repozitář, je nutné se podrobně seznámit s výchozím metadatovým modelem. <a href="https://techlib.github.io/CCMM/en/">Czech Core Metadata Model (CCMM)</a>.</p>
 <h2 id="co-si-ujasnit-pred-vytvorenim-metadatoveho-profilu-pro-repozitar">Co si ujasnit před vytvořením metadatového profilu pro repozitář<a class="headerlink" href="#co-si-ujasnit-pred-vytvorenim-metadatoveho-profilu-pro-repozitar" title="Permanent link">&para;</a></h2>
 <ol>
 <li>
@@ -914,20 +914,20 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 </li>
 </ol>
 <h2 id="vytvoreni-noveho-aplikacniho-profilu">Vytvoření nového aplikačního profilu<a class="headerlink" href="#vytvoreni-noveho-aplikacniho-profilu" title="Permanent link">&para;</a></h2>
-<p>V hlavním menu zvolte možnost „Průvodce projektem“ – Vytvořit aplikační profil.</p>
+<p>V hlavním menu zvolte možnost „Nová specifikace“ – Vytvořit aplikační profil.</p>
 <p><img alt="Nový projekt" src="../assets/images/nový-projekt-cs.webp" /></p>
-<p>Vyberte "Aplikační profil"</p>
+<p>Vyberte "Nová specifikace"</p>
 <p><img alt="Průvodce projektem" src="../assets/images/nový-aplikační-profil-cs.webp" /></p>
 <ol>
 <li>
 <p>Do <strong>URL</strong> vložte URL specifikace, ze které chcete aplikační profil vytvořit. 
    Pokud vytváříte aplikační profil pro CCMM, vložte link na něj:
    <a href="https://model.ccmm.cz/research-data/en/">https://model.ccmm.cz/research-data/en/</a>.
-   Pokud už teď víte, že chcete profilovat i další specifikace, volžte na další řádky i jejich URL.
+   Pokud už teď víte, že chcete profilovat i další specifikace, vložte na další řádky i jejich URL.
    Volbu <strong>Vybrat slovníky dle OFN</strong> používat nebudeme.</p>
 </li>
 <li>
-<p>Nechte vybrané <strong>Autoprofil</strong> - vytovří se tím profil celého CCMM (případně i dalších specifikací), včetně datových struktur. V editoru modelu nebudou profily tříd a vlastností přidány na plátno - to lze udělat ručně - v profilu však budou.</p>
+<p>Nechte vybrané <strong>Autoprofil</strong> - vytvoří se tím profil celého CCMM (případně i dalších specifikací), včetně datových struktur. V editoru modelu nebudou profily tříd a vlastností přidány na plátno - to lze udělat ručně - v profilu však budou.</p>
 </li>
 <li>
 <p>Zadejte <strong>Název</strong> (např. „CCMM AP pro doménu XY“), případně <strong>Popis</strong></p>
@@ -935,14 +935,14 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 <li>
 <p>Vyplňte <strong>Base IRI</strong> – základ IRI (Internationalized Resource Identifier) prvků vašeho profilu: <code>https://example.com/profile/mujprofil#</code></p>
 <p><strong>Poznámka:</strong> Doporučujeme promyslet předem; lze jej však později upravit.
-Záložka <em>profile</em> obsahuje všechny slovniky použité ve výchozím metadatovém modelu.
+Záložka <em>profile</em> obsahuje všechny slovníky použité ve výchozím metadatovém modelu.
 Mohu si zobrazit co obsahuje zvolený slovník.</p>
 </li>
 <li>
 <p>Pokud chcete označit svůj projekt štítkem, můžete tak udělat v poli <strong>Štítky</strong>.</p>
 </li>
 <li>
-<p>Klepnutím na tlačítko <strong>Vyvořit</strong> se vytvoří váš aplikační profil. Tento krok vyžaduje, aby profilované specifikace byly dostupné, a může chvíli trvat</p>
+<p>Klepnutím na tlačítko <strong>Vytvořit</strong> se vytvoří váš aplikační profil. Tento krok vyžaduje, aby profilované specifikace byly dostupné, a může chvíli trvat.</p>
 </li>
 </ol>
 <p><img alt="Informace o novém aplikačním profilu" src="../assets/images/nový-aplikační-profil-informace-cs.webp" /></p>
@@ -951,20 +951,20 @@ Mohu si zobrazit co obsahuje zvolený slovník.</p>
 <p>Zde mohu odebírat nepotřebné profily tříd a vlastností, případně prohlížet existující.</p>
 <p>Pro přidání nového profilu třídy či vlastnosti je třeba najít to, co chci profilovat, a vytvořit profil tlačítkem 🧲.
 To může být profil třídy, profil atributu či profil vztahu v případě, že chci profilovat něco z existujícího aplikačního profilu.
-Zrovnatak to může být třída, atribut či vztah, pokud chci profilovat něco přímo ze slovníku.</p>
+Zrovna tak to může být třída, atribut či vztah, pokud chci profilovat něco přímo ze slovníku.</p>
 <h2 id="pridani-profilu-trid">Přidání profilů tříd<a class="headerlink" href="#pridani-profilu-trid" title="Permanent link">&para;</a></h2>
 <p>Klikneme na 🧲 u třídy či profilu třídy, který chceme profilovat - přidat do aktuálního aplikačního profilu.</p>
 <p>Rozhodneme se, zda chceme třídu převzít tak, jak je definována ve výchozím metadatovém modelu, nebo ji budeme upravovat.</p>
 <p><strong>Name:</strong> Pojmenování třídy.</p>
-<p><strong>IRI</strong> <em>(International Resource Identifier)</em> Identifikátor třídy.</p>
+<p><strong>IRI</strong> <em>(Internationalized Resource Identifier)</em> Identifikátor třídy.</p>
 <p><strong>Specialization:</strong> Zda se jedná o specializaci jiné třídy.</p>
 <p><strong>Definition:</strong> Stručný popis dané třídy. Možné uvést i v několika jazycích.<br />
 <strong>Příklad:</strong> Agent: Any entity carrying out actions with respect to the entities Catalogue and the Catalogued Resources.*</p>
-<p><strong>Usage note:</strong> Poznámka k použití dané třídy. Př. "V tomto profilu se dataset pooužívá pro XYZ."</p>
+<p><strong>Usage note:</strong> Poznámka k použití dané třídy. Př. "V tomto profilu se dataset používá pro XYZ."</p>
 <p><strong>External documentation:</strong> Odkaz na externí dokumentaci popisující danou třídu.</p>
 <p><strong>Role:</strong> Určím zda bude role hlavní (main) nebo podpůrná (supportive). Hlavní role jsou důležité prvky metadatového profilu př. dataset, katalog. Podpůrná zahrnuje méně důležité např. téma. Role se nedědí mezi profily.</p>
 <p><img alt="Přiřazení řízeného slovníku" src="../assets/images/řízený-slovník-přiřazení-cs.webp" /></p>
-<p><strong>Controlled vocabularies:</strong> Zde lze danému profilu třídy přiřazovat řízené slovníky, ze kterých musí pocházet instance dané třídy. Lze přiřadit více řízených slovníků. U každého řízenému slovníku lze určit, zda položky z něj zde být použity musí (<strong>MUST</strong>), musí být použita alespoň jedna (<strong>AT LEAST ONE</strong>), zda je použití řízeného slovníku doporučené (<strong>RECOMMENDED</strong>) nebo pouze zmíněno jako možnost (<strong>MAY</strong>).</p>
+<p><strong>Controlled vocabularies:</strong> Zde lze danému profilu třídy přiřazovat řízené slovníky, ze kterých musí pocházet instance dané třídy. Lze přiřadit více řízených slovníků. U každého řízeného slovníku lze určit, zda položky z něj zde být použity musí (<strong>MUST</strong>), musí být použita alespoň jedna (<strong>AT LEAST ONE</strong>), zda je použití řízeného slovníku doporučené (<strong>RECOMMENDED</strong>) nebo pouze zmíněno jako možnost (<strong>MAY</strong>).</p>
 <h2 id="pridani-profilu-atributu">Přidání profilů atributů<a class="headerlink" href="#pridani-profilu-atributu" title="Permanent link">&para;</a></h2>
 <p><img alt="Profil atributu" src="../assets/images/přidání-atributu.webp" /></p>
 <p>U profilů tříd je možné přidat profily atributů.

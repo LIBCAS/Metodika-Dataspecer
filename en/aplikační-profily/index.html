@@ -962,7 +962,7 @@ You can display the contents of a selected vocabulary.</p>
 Click on <strong>Create new profile</strong> (horseshoe symbol).</p>
 <p>We decide whether we want to adopt the class as it is defined in the default metadata model, or we will modify it.</p>
 <p><strong>Name:</strong> Class naming.</p>
-<p><strong>IRI</strong> <em>(International Resource Identifier)</em> Class identifier.</p>
+<p><strong>IRI</strong> <em>(Internationalized Resource Identifier)</em> Class identifier.</p>
 <p><strong>Specialization:</strong> Whether it is a specialization of another class.</p>
 <p><strong>Definition:</strong> Brief description of the given class. Can also be stated in several languages.<br />
 <strong>Example:</strong> Agent: Any entity carrying out actions with respect to the entities Catalogue and the Catalogued Resources.*</p>
@@ -971,25 +971,33 @@ Click on <strong>Create new profile</strong> (horseshoe symbol).</p>
 <p><strong>Role:</strong> I determine whether the role will be main or supportive. Main roles are important elements of the metadata profile, e.g., dataset, catalog. Supportive includes less important ones, e.g., theme. Roles are not inherited between profiles.</p>
 <p><img alt="Assigning a controlled vocabulary" src="../assets/images/řízený-slovník-přiřazení-en.webp" /></p>
 <p><strong>Controlled vocabularies:</strong> Here you can assign controlled vocabularies to the class profile, specifying where instances of the class must come from. Multiple controlled vocabularies can be assigned. For each one, specify whether its entries must be used (<strong>MUST</strong>), at least one entry must be used (<strong>AT LEAST ONE</strong>), its use is recommended (<strong>RECOMMENDED</strong>), or it is merely mentioned as an option (<strong>MAY</strong>).</p>
-<p>On the left I see the catalog - classes in the application profile. Added ones are colored green. On the right is the visual model where I see
+<p>On the left is the catalog - classes in the application profile. Added ones are colored green. On the right is the visual model where I see
 <img alt="Class Display" src="../assets/images/katalog-vizuální-model.webp" /></p>
 <h2 id="adding-attributes">▶️ Adding attributes<a class="headerlink" href="#adding-attributes" title="Permanent link">&para;</a></h2>
-<p>For classes, it is then necessary to add attributes.
-1. I add an attribute with the plus symbol.</p>
+<p>For classes, it is then necessary to add attributes.</p>
 <ol>
-<li>Define what you are based on <strong>Profile of</strong> and for which class you define the attribute <strong>Domain</strong>.</li>
+<li>
+<p>I add an attribute with the plus symbol.</p>
+</li>
+<li>
+<p>Define what you are based on <strong>Profile of</strong> and for which class you define the attribute <strong>Domain</strong>.</p>
+</li>
 </ol>
 <p><img alt="Attribute" src="../assets/images/přidání-atributu.webp" /></p>
 <h2 id="adding-relationships-between-classes">▶️ Adding relationships between classes<a class="headerlink" href="#adding-relationships-between-classes" title="Permanent link">&para;</a></h2>
 <p>Now we add another class to our profile (funding reference).
 In the relationship section, I add a relationship between these classes (has funding reference).
-<img alt="Relationship" src="../assets/images/profil-vztahu.webp" />
-1. I add an attribute with the plus symbol.</p>
+<img alt="Relationship" src="../assets/images/profil-vztahu.webp" /></p>
 <ol>
-<li>Define what you are based on <strong>Profile of</strong> and for which class you define the attribute <strong>Domain</strong>
-<strong>Cardinality</strong>
-Determines how many times a certain relationship or property between two classes can or must be used. In other words, it describes the number of occurrences that are allowed or required between objects.</li>
+<li>
+<p>I add an attribute with the plus symbol.</p>
+</li>
+<li>
+<p>Define what you are based on <strong>Profile of</strong> and for which class you define the attribute <strong>Domain</strong></p>
+</li>
 </ol>
+<p><strong>Cardinality</strong>
+Determines how many times a certain relationship or property between two classes can or must be used. In other words, it describes the number of occurrences that are allowed or required between objects.</p>
 <p>For example, if a dataset has a title property, cardinality 1..1 means it must have exactly one title. If the cardinality were 0..*, it could have zero, one, or more titles.</p>
 <p>Cardinality is often written in the format:</p>
 <p>0..1 – at most one occurrence (optional),</p>
