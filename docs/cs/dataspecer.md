@@ -14,7 +14,7 @@ Podrobnější informace o spuštění pomocí Dockeru naleznete na
 
 ## Správce projektů
 V rozhraní Dataspecer se specifikaci říká projekt.
-![Správce projektů](assets/images/manager.webp)
+![Správce projektů](assets/images/správce-projektů-cs.webp)
 
 Základním rozhraním je správce projektů.
 Každý slovník a každý aplikační profil je samostatným projektem.
@@ -22,7 +22,7 @@ Projekt lze rozkliknout a vidět jeho vnitřní strukturu, to však nebudeme pot
 
 ## Možnosti projektu
 
-![Možnosti projektu](assets/images/další_možnosti.webp)
+![Možnosti projektu](assets/images/další-možnosti-cs.webp)
 
 - **Exportovat specifikaci** stáhne specifikaci vytvořeného slovníku/aplikačního profilu ve formě zip archivu k publikaci na webu, např. na [GitHub Pages](https://pages.github.com).
 - **Zobrazit dokumentaci (cs/en)** zobrazí náhled dokumentace k vytvořené specifikaci v angličtině či češtině, viz [generovaná dokumentace](#generovana-dokumentace).
@@ -38,10 +38,10 @@ Projekt lze rozkliknout a vidět jeho vnitřní strukturu, to však nebudeme pot
 
 ## Nová specifikace
 Pro vytvoření nové specifikace klikneme na tlačítko Nová specifikace.
-![Nový projekt](assets/images/nový_projekt.webp)
+![Nový projekt](assets/images/nový-projekt-cs.webp)
 
 A zvolíme jednu z možností:
-![Nová specifikace](assets/images/průvodce_projektem.webp)
+![Nová specifikace](assets/images/průvodce-projektem-cs.webp)
 
 Jak slovník, tak aplikační profil je tvořen v [**editoru modelu**](editor-modelu.md).
 

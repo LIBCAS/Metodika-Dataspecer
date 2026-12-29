@@ -6,7 +6,7 @@ V hlavním rozhraní vidíme po levé straně katalog. Ten obsahuje prvky které
 V horním rozhraní mám možnost práci uložit (tlačítko save). Práci je třeba pravidelně ukládat.
 V Dataspeceru není automatické ukládání.
 
-![Uložit](assets/images/save.webp)
+![Uložit](assets/images/uložení.webp)
 
 **Classes (Třídy)**
  [Třída](slovník-pojmů.md#trida-class) označuje typ objektů, které sdílejí stejné vlastnosti a význam.
@@ -26,9 +26,9 @@ Po pravé straně je vizuální model.
 Zde jsou zobrazeny všechny používané prvky a vztahy mezi nimi.
 
 
-![Vizuální model](assets/images/modelvizualni.webp)
+![Vizuální model](assets/images/vizuální-model-v-editoru.webp)
 
 
 V sekci layout je možné nastavit jakým způsobem se bude vizuální model zobrazovat.
 
-![Layout](assets/images/layout.webp)
+![Layout](assets/images/rozvržení.webp)

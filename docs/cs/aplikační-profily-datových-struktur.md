@@ -1,23 +1,23 @@
 
 Pokud jsme vytvořili profil CCMM s možností "Autoprofile", vytvořily se nám i profily datových struktur.
 
-![Přehled datových struktur](assets/images/ds_ap_overview_cs.webp)
+![Přehled datových struktur](assets/images/datová-struktura-přehled-cs.webp)
 
 Ty využijeme proto, aby výsledná XML schémata byla i strukturálně kompatibilní s těmi v CCMM.
 Při pohledu na konkrétní strukturu uvidíme tag `[Structure profile]`, který říká, že tato datová struktura je profilem existující datové struktury (z CCMM).
 Konkrétně pak XML instance takto rozšířených datových struktur by měly být validní podle originálního CCMM XSD, které však nebude validovat případné rozšíření.
 XSD vygenerovaná z profilu datové struktury pak budou validovat CCMM včetně rozšíření.
 
-![Profil datové struktury](assets/images/ds_ap_structure_cs.webp)
+![Profil datové struktury](assets/images/datová-struktura-profil-cs.webp)
 
 Do profilu datové struktury můžeme přidávat nové položky z aktuálního aplikačního profilu, rozšiřující v daném místě datovou strukturu CCMM. Nepovinné položky můžeme i odebírat.
 Nové položky uvidíme se značkou `[New in profile]`.
 
-![Nová položka v profilu datové struktury](assets/images/ds_ap_new_value_cs.webp)
+![Nová položka v profilu datové struktury](assets/images/datová-struktura-nová-hodnota-cs.webp)
 
 Rozšířené datové struktuře také nastavíme vlastní prefix a XML namespace.
 
-![Namespace profilu datové struktury](assets/images/ds_ap_namespace_cs.webp)
+![Namespace profilu datové struktury](assets/images/datová-struktura-jmenný-prostor-cs.webp)
 
 Při generování výsledné dokumentace dostaneme ke každému profilu datové struktury 2 XML schémata:
 
@@ -41,5 +41,5 @@ targetNamespace="https://schema.ccmm.cz/research-data/1.1">
 
 Rozšiřující XML schéma s namespace rozšíření, odkazované z minulého XSD.
 
-![XSD rozšíření profilu datové struktury](assets/images/ds_ap_xsd_extension_cs.webp)
+![XSD rozšíření profilu datové struktury](assets/images/datová-struktura-rozšíření-xsd.webp)
 

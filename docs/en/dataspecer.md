@@ -6,7 +6,7 @@ In the Dataspecer interface, a specification is called a project.
 
 ## Project Manager
 
-![Project Manager](assets/images/manager-en.webp)
+![Project Manager](assets/images/správce-projektů-en.webp)
 
 The basic interface is the project manager.
 Each vocabulary and each application profile is a separate project.
@@ -33,7 +33,7 @@ To create a new specification, click the New dataspec button.
 ![New Project](assets/images/nový-projekt-en.webp)
 
 And choose one of the options:
-![New Specification](assets/images/průvodce_projektem-en.webp)
+![New Specification](assets/images/průvodce-projektem-en.webp)
 
 Both vocabulary and application profile are created in the [**model editor**](editor-modelu.md).
 

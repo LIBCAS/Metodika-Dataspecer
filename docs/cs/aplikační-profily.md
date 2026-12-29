@@ -14,11 +14,11 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 ## Vytvoření nového aplikačního profilu
 V hlavním menu zvolte možnost „Průvodce projektem“ – Vytvořit aplikační profil.
 
-![Nový projekt](assets/images/nový_projekt.webp)
+![Nový projekt](assets/images/nový-projekt-cs.webp)
 
 Vyberte "Aplikační profil"
 
-![Průvodce projektem](assets/images/nový_ap.webp)
+![Průvodce projektem](assets/images/nový-aplikační-profil-cs.webp)
 
 1. Do **URL** vložte URL specifikace, ze které chcete aplikační profil vytvořit. 
    Pokud vytváříte aplikační profil pro CCMM, vložte link na něj:
@@ -40,7 +40,7 @@ Vyberte "Aplikační profil"
 
 6. Klepnutím na tlačítko **Vyvořit** se vytvoří váš aplikační profil. Tento krok vyžaduje, aby profilované specifikace byly dostupné, a může chvíli trvat
 
-![Informace o novém aplikačním profilu](assets/images/nový_ap_info.webp)
+![Informace o novém aplikačním profilu](assets/images/nový-aplikační-profil-informace-cs.webp)
 
 Po vytvoření nového aplikačního profilu se otevře editor modelu.
 
@@ -73,13 +73,13 @@ Rozhodneme se, zda chceme třídu převzít tak, jak je definována ve výchozí
 
 **Role:** Určím zda bude role hlavní (main) nebo podpůrná (supportive). Hlavní role jsou důležité prvky metadatového profilu př. dataset, katalog. Podpůrná zahrnuje méně důležité např. téma. Role se nedědí mezi profily.
 
-![Přiřazení řízeného slovníku](assets/images/cv-assignment-cs.webp)
+![Přiřazení řízeného slovníku](assets/images/řízený-slovník-přiřazení-cs.webp)
 
 **Controlled vocabularies:** Zde lze danému profilu třídy přiřazovat řízené slovníky, ze kterých musí pocházet instance dané třídy. Lze přiřadit více řízených slovníků. U každého řízenému slovníku lze určit, zda položky z něj zde být použity musí (**MUST**), musí být použita alespoň jedna (**AT LEAST ONE**), zda je použití řízeného slovníku doporučené (**RECOMMENDED**) nebo pouze zmíněno jako možnost (**MAY**).
 
 ## Přidání profilů atributů
 
-![Profil atributu](assets/images/add_attribute.webp)
+![Profil atributu](assets/images/přidání-atributu.webp)
 
 U profilů tříd je možné přidat profily atributů.
 To uděláme nejlépe nalezením atributu či profilu atributu v katalogu a kliknutím na 🧲.
@@ -98,7 +98,7 @@ Alternativně mohu profil atributu přidat symbolem ➕ (plus) u profilu třídy
 ## Přidání profilů vztahů mezi třídami
 
 V části _Relationship_ přidáme profil vztahu mezi třídami profilující vztah ze slovníku.
-![Profil vztahu](assets/images/relationship_profile.webp)
+![Profil vztahu](assets/images/profil-vztahu.webp)
 
 Zde musíme specifikovat, které profily tříd jsou **domain** a **range**.
 
