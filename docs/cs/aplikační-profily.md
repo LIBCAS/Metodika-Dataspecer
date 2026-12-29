@@ -4,6 +4,7 @@ Než začneme v Datasecpeceru vytvářet samotný aplikační profil pro náš r
 
 
 ## Co si ujasnit před vytvořením metadatového profilu pro repozitář
+
 1. Potřebujeme vlastní aplikační profil? Pokud CCMM pokrývá mé potřeby, žádný jiný aplikační profil nepotřebuji.
 
 2. Co budeme popisovat? Umožňuje výchozí metadatový model (CCMM) a dostupné slovníky popsat všechny potřebné entity? Existují oborové slovníky, které je možné pro náš repozitář využít? Jsou dostupné ve vhodném formátu, tj. RDF? Pokud ne, potřebujeme chybějící pojmy dodefinovat ve vlastním slovníku, který bude dále použit v novém aplikačním profilu.
@@ -21,19 +22,23 @@ Vyberte "Aplikační profil"
 
 1. Do **URL** vložte URL specifikace, ze které chcete aplikační profil vytvořit. 
    Pokud vytváříte aplikační profil pro CCMM, vložte link na něj:
-   [https://techlib.github.io/CCMM/en/](https://techlib.github.io/CCMM/en/).
+   [https://model.ccmm.cz/research-data/en/](https://model.ccmm.cz/research-data/en/).
    Pokud už teď víte, že chcete profilovat i další specifikace, volžte na další řádky i jejich URL.
+   Volbu **Vybrat slovníky dle OFN** používat nebudeme.
 
 2. Nechte vybrané **Autoprofil** - vytovří se tím profil celého CCMM (případně i dalších specifikací), včetně datových struktur. V editoru modelu nebudou profily tříd a vlastností přidány na plátno - to lze udělat ručně - v profilu však budou.
 
 3. Zadejte **Název** (např. „CCMM AP pro doménu XY“), případně **Popis**
 
-4. Vyplňte **Base IRI** – základ IRI (Internationalized Resource Identifier),  
-   prvků vašeho profilu: `https://example.com/profile/mujprofil#`
+4. Vyplňte **Base IRI** – základ IRI (Internationalized Resource Identifier) prvků vašeho profilu: `https://example.com/profile/mujprofil#`
 
-   **Poznámka:** Doporučujeme promyslet předem; lze jej však později upravit.
-Záložka *profile* obsahuje všechny slovniky použité ve výchozím metadatovém modelu.
-Mohu si zobrazit co obsahuje zvolený slovník.
+    **Poznámka:** Doporučujeme promyslet předem; lze jej však později upravit.
+    Záložka *profile* obsahuje všechny slovniky použité ve výchozím metadatovém modelu.
+    Mohu si zobrazit co obsahuje zvolený slovník.
+
+5. Pokud chcete označit svůj projekt štítkem, můžete tak udělat v poli **Štítky**.
+
+6. Klepnutím na tlačítko **Vyvořit** se vytvoří váš aplikační profil. Tento krok vyžaduje, aby profilované specifikace byly dostupné, a může chvíli trvat
 
 ![Informace o novém aplikačním profilu](assets/images/nový_ap_info.webp)
 
@@ -67,6 +72,10 @@ Rozhodneme se, zda chceme třídu převzít tak, jak je definována ve výchozí
 **External documentation:** Odkaz na externí dokumentaci popisující danou třídu.
 
 **Role:** Určím zda bude role hlavní (main) nebo podpůrná (supportive). Hlavní role jsou důležité prvky metadatového profilu př. dataset, katalog. Podpůrná zahrnuje méně důležité např. téma. Role se nedědí mezi profily.
+
+![Přiřazení řízeného slovníku](assets/images/cv-assignment-cs.webp)
+
+**Controlled vocabularies:** Zde lze danému profilu třídy přiřazovat řízené slovníky, ze kterých musí pocházet instance dané třídy. Lze přiřadit více řízených slovníků. U každého řízenému slovníku lze určit, zda položky z něj zde být použity musí (**MUST**), musí být použita alespoň jedna (**AT LEAST ONE**), zda je použití řízeného slovníku doporučené (**RECOMMENDED**) nebo pouze zmíněno jako možnost (**MAY**).
 
 ## Přidání profilů atributů
 

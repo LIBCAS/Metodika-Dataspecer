@@ -58,22 +58,15 @@ ex:JanNovak schema:jobTitle "analytik"
 ```
 říká, že Jan Novák má pracovní pozici „analytik".
 
-## Řízený slovník
-Řízené slovníky určují povolené hodnoty, které lze použít pro danou třídu či atribut (např. výběrem z hodnot ve vkládacím formuláři při vytváření záznamu). Systémy obvykle pracují s více řízenými slovníky, z nichž každý pokrývá jinou oblast popisu. Řízené slovníky se používají proto, aby byl popis dat jednotný, srozumitelný a strojově zpracovatelný.
-
-Příklady řízených slovníků:
-
-Typ zdroje 
-
-Jazyk – standardizované jazykové kódy
-
-Formát souboru – např. PDF, CSV, XML
-
-MIME typ – např. application/pdf, text/csv
-
-Přístupová práva – např. veřejný, omezený, neveřejný
+## Řízené slovníky
+Jsou známé také jako číselníky.
+Jedná se o výčty hodnot pro nějakou vlastnost, např. Kontinenty, Země, Frekvence apod.
+Mohou být ploché i hierarchické, pak se jedná o taxonomie.
+Jejich životní cyklus je jiný než životní cyklus specifikace, ve které jsou použity, typicky jsou aktualizovány častěji.
+Často jsou publikovány jako otevřená data.
 
 Některé řízené slovníky mohou být přebírány z externích autorit, jiné jsou spravovány lokálně a průběžně aktualizovány podle potřeb dané domény.
+Typicky se jedná o slovníky modelované pomocí [Simple Knowledge Organization System (SKOS)](https://www.w3.org/TR/skos-reference/).
 
 ## Sémantické datové specifikace
 Sémantická datová specifikace je formální popis datové struktury, který kromě technické definice dat (např. typy, atributy, vztahy) zahrnuje také význam těchto dat v konkrétním doménovém kontextu. Cílem je zajistit jednoznačnou interpretaci a správné porozumění datům napříč různými systémy, organizacemi i uživateli. Taková specifikace často využívá standardy jako ontologie, datové slovníky nebo modely typu `RDF`/`OWL`, které umožňují propojení dat s jejich sémantikou a tím podporují interoperabilitu, validaci a automatizované zpracování.

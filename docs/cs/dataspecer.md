@@ -27,19 +27,21 @@ Projekt lze rozkliknout a vidět jeho vnitřní strukturu, to však nebudeme pot
 - **Exportovat specifikaci** stáhne specifikaci vytvořeného slovníku/aplikačního profilu ve formě zip archivu k publikaci na webu, např. na [GitHub Pages](https://pages.github.com).
 - **Zobrazit dokumentaci (cs/en)** zobrazí náhled dokumentace k vytvořené specifikaci v angličtině či češtině, viz [generovaná dokumentace](#generovana-dokumentace).
 - **Upravit šablonu dokumentace** Otevře se HTML editor, kde lze editovat vzhled šablony vytvářené dokumentace. Ta využívá systém [ReSpec](https://respec.org/docs/).
-- **Importovat z URL** umožní přidat existující slovník či aplikační profil vytvořený v Dataspeceru do aktuální specifikace.
-- **Zálohovat do souboru** stáhne zálohu projektu ve formě ZIP archivu, který lze na libovolné Dataspecer instanci opět nahrát pomocí tlačítka Import. Nelze však takto nahrát zálohu na instanci, kde již importovaný projekt existuje.
-- **Duplikovat** Vytvoří kopii projektu.   
-- **Rename** přejmenuje projekt.  
+- **Profilovat specifikaci z URL** umožní přidat existující slovník či aplikační profil vytvořený v Dataspeceru pro profilování do aktuální specifikace.
+- **Řízené slovníky** umožňuje identifikovat řízené slovníky pro použití ve specifikaci.
+- **Zálohovat do souboru** stáhne zálohu projektu ve formě ZIP archivu, který lze na libovolné Dataspecer instanci opět nahrát pomocí tlačítka **Import**. Nelze však takto nahrát zálohu na instanci, kde již importovaný projekt existuje. Tuto zálohu doporučujeme archivovat v Git repozitáři specifikace při každé větší změně.
+- **Klonovat projekt** Vytvoří kopii projektu.
+- **Přejmenovat** přejmenuje projekt.
+- **Upravit štítky** umožňuje upravovat barevné štítky projektu.
 - **Upravit data modelu** slouží pro debugování, nebudeme potřebovat.
 - **Odstranit** vymaže projekt.
 
 ## Nová specifikace
-Pro vytvoření nové specifikace klikneme na tlačítko Průvodce projektem.
+Pro vytvoření nové specifikace klikneme na tlačítko Nová specifikace.
 ![Nový projekt](assets/images/nový_projekt.webp)
 
 A zvolíme jednu z možností:
-![Průvodce projektem](assets/images/průvodce_projektem.webp)
+![Nová specifikace](assets/images/průvodce_projektem.webp)
 
 Jak slovník, tak aplikační profil je tvořen v [**editoru modelu**](editor-modelu.md).
 
