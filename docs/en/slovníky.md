@@ -47,5 +47,5 @@ Subsequently, classes and properties from the vocabulary will be added to the ca
 ![Added DCAT vocabulary](assets/images/přidaný-slovník-dcat.webp)
 
 ## What in the end?
-Save using the `💾👋 Save and leave` button and [generate documentation](dataspecer.md#project-options).
+Save using the `💾👋 Save and leave` button and [generate documentation](dataspecer.md#more-project-options).
 Subsequently, we can publish the vocabulary on the web and use it, for example, when creating an [application profile](aplikační-profily.md).

@@ -47,5 +47,5 @@ Následně budou třídy a vlastnosti ze slovníku přidány do katalogu, a je m
 ![Přidaný slovník DCAT](assets/images/přidaný-slovník-dcat.webp)
 
 ## Co nakonec?
-Uložit pomocí tlačítka `💾👋 Save and leave` a [vygenerovat dokumentaci](dataspecer.md#moznosti-projektu).
+Uložit pomocí tlačítka `💾👋 Save and leave` a [vygenerovat dokumentaci](dataspecer.md#dalsi-akce-a-moznosti-projektu).
 Následně můžeme slovník vystavit na web, a použít třeba při tvorbě [aplikačního profilu](aplikační-profily.md).
